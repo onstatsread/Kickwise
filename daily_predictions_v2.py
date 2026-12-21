@@ -38,7 +38,11 @@ from daily_predictions import (
     draw_ratio_check,
     pred2_list_card,
     fav2_candidate, build_fav2_message,
+    build_pred2_text, pred2_color,
 )
+
+# Low Ratio Under List: draw ratio must be below this (negatives included)
+LOW_RATIO_UNDER_MAX = 0.3
 
 
 def get_fixtures_v2(date_str):
@@ -162,6 +166,7 @@ def main():
     drawratio_cards = []    # Draw Ratio List matches
     pred2_cards = []        # Prediction 2 List matches
     fav2_items = []        # Favourite +2 Handicap List picks
+    low_ratio_under_cards = []  # Low Ratio Under List matches
 
     for m in all_matches:
         pred = get_prediction_v2(m["league_name"], m["fix"]["home"], m["fix"]["away"], date_str)
@@ -378,6 +383,27 @@ def main():
                 )
 
 
+            # Low Ratio Under List — ratio below 0.3, O/U result under /
+            # under confirmed, and Prediction 2 not black (no Prediction 2 is fine)
+            _ratio = (_dr or {}).get("ratio")
+            _ou = str((pred.get("ou25_value_signal") or {}).get("result") or "").strip().lower()
+            _p2 = build_pred2_text(pred)
+            _colour, _dot = pred2_color(pred)
+            if (
+                _ratio is not None and _ratio < LOW_RATIO_UNDER_MAX
+                and _ou in ("under", "under confirmed")
+                and not (_p2 and _colour == "black")
+            ):
+                _p2_line = f"{_p2} {_dot}" if _p2 else "—"
+                low_ratio_under_cards.append(
+                    f"🕐 {match_time} | {m['league_name']}\n"
+                    f"👥 {m['fix']['home']} vs {m['fix']['away']}\n"
+                    f"🎯 Prediction 2: {_p2_line}\n"
+                    f"📐 Ratio: {_ratio:.2f}\n"
+                    f"📈 O/U Result: {_ou}"
+                )
+
+
             # Prediction 2 List — needs BOTH Prediction 2 and an H/D/A decision
             _p2card = pred2_list_card(
                 pred, m["league_name"], m["fix"]["home"], m["fix"]["away"], match_time,
@@ -548,6 +574,18 @@ def main():
         send_telegram_notification(drawratio_message, "dratio")
     else:
         print("\nℹ️ Draw ratio list: no matches today.")
+
+    if low_ratio_under_cards:
+        low_ratio_under_message = (
+            f"🔻 Kickwise Low Ratio Under List — {today_display}\n"
+            f"{len(low_ratio_under_cards)} match(es): ratio below {LOW_RATIO_UNDER_MAX} "
+            "+ under + Prediction 2 not black\n\n"
+            + "\n\n".join(low_ratio_under_cards)
+        )
+        # same Telegram destination as the Draw Ratio List
+        send_telegram_notification(low_ratio_under_message, "dratio")
+    else:
+        print("\nℹ️ Low ratio under list: no matches today.")
 
     if pred2_cards:
         pred2_message = (
