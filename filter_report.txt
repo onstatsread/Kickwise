@@ -1,40 +1,40 @@
-3356 scored matches
+4790 scored matches
 
-Baseline: home not-lose 68%, away not-lose 56%
+Baseline: home not-lose 69%, away not-lose 56%
 
-Blog2 standard (Away + under) - 160 picks
-  graded (assumed +N handicap): win 60, push 0, loss 100
-  side won 38% | side did not lose 61%
-  under 2.5 hit: 41% (base 47%)
-  straight-win picks with market odds: 160, flat-stake return -6%
+Blog2 standard (Away + under) - 303 picks
+  graded (assumed +N handicap): win 115, push 0, loss 188
+  side won 38% | side did not lose 63%
+  under 2.5 hit: 43% (base 48%)
+  straight-win picks with market odds: 303, flat-stake return -2%
 
-DC signal 1 - 293 picks
-  graded (assumed +N handicap): win 213, push 28, loss 52
-  side won 27% | side did not lose 55%
-    Home 2-handicap: 89 (win 61, push 16, loss 12)
-    Away 2-handicap: 58 (win 47, push 5, loss 6)
-    Home win or draw: 57 (win 37, push 0, loss 20)
-    Away 3-handicap: 35 (win 26, push 5, loss 4)
-    Away win or draw: 29 (win 20, push 0, loss 9)
-    Home 3-handicap: 25 (win 22, push 2, loss 1)
+DC signal 1 - 543 picks
+  graded (assumed +N handicap): win 411, push 47, loss 85
+  side won 28% | side did not lose 58%
+    Home 2-handicap: 157 (win 118, push 24, loss 15)
+    Away 2-handicap: 112 (win 88, push 10, loss 14)
+    Home win or draw: 107 (win 75, push 0, loss 32)
+    Away 3-handicap: 66 (win 54, push 8, loss 4)
+    Away win or draw: 56 (win 38, push 0, loss 18)
+    Home 3-handicap: 45 (win 38, push 5, loss 2)
 
-DC signal 2 - 214 picks
-  graded (assumed +N handicap): win 184, push 17, loss 13
-  side won 44% | side did not lose 69%
+DC signal 2 - 391 picks
+  graded (assumed +N handicap): win 346, push 25, loss 20
+  side won 43% | side did not lose 70%
     Home 2-handicap: 70 (win 61, push 4, loss 5)
     Away 2-handicap: 35 (win 29, push 5, loss 1)
-    Home 2-handicap 📐 Draw ratio: 0.60 (not sent): 3 (win 2, push 1, loss 0)
-    Home 2-handicap 📐 Draw ratio: 0.01 (not sent): 3 (win 3, push 0, loss 0)
-    Home 2-handicap 📐 Draw ratio: 0.81 (not sent): 3 (win 3, push 0, loss 0)
-    Away 2-handicap 📐 Draw ratio: 0.45 (not sent): 2 (win 2, push 0, loss 0)
+    Home 2-handicap 📐 Draw ratio: 0.60 (not sent): 7 (win 5, push 1, loss 1)
+    Home 2-handicap 📐 Draw ratio: 0.32 (not sent): 4 (win 4, push 0, loss 0)
+    Home 2-handicap 📐 Draw ratio: 0.76 (not sent): 4 (win 3, push 0, loss 1)
+    Home 2-handicap 📐 Draw ratio: 0.71 (not sent): 4 (win 4, push 0, loss 0)
 
-DC signal 3 - 266 picks
-  graded (assumed +N handicap): win 190, push 27, loss 49
-  side won 33% | side did not lose 61%
-  straight-win picks with market odds: 57, flat-stake return -9%
-    Home 2-handicap: 121 (win 91, push 18, loss 12)
-    Away 2-handicap: 88 (win 69, push 9, loss 10)
-    Home: 51 (win 29, push 0, loss 22)
-    Away: 6 (win 1, push 0, loss 5)
+DC signal 3 - 552 picks
+  graded (assumed +N handicap): win 411, push 50, loss 91
+  side won 35% | side did not lose 63%
+  straight-win picks with market odds: 111, flat-stake return -4%
+    Home 2-handicap: 230 (win 185, push 27, loss 18)
+    Away 2-handicap: 211 (win 164, push 23, loss 24)
+    Home: 94 (win 53, push 0, loss 41)
+    Away: 17 (win 9, push 0, loss 8)
 
-wrote 933 rows -> filter_picks.csv
+wrote 1789 rows -> filter_picks.csv

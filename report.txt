@@ -1,22 +1,22 @@
-3376 matches with scores
+4820 matches with scores
 
 D64 -> teams scored matches?
-  both                         1066/1961  (54%)
-  one                          372/967  (38%)
+  both                         1582/2920  (54%)
+  one                          528/1407  (38%)
 
 B46 -> total goals within the stated number
-  4goals                       571/1545  (37%)
-  3goals                       316/691  (46%)
-  5 goals                      0/489  (0%)
-  2goals or less               239/387  (62%)
-  5goals                       62/264  (23%)
+  4goals                       805/2190  (37%)
+  3goals                       444/951  (47%)
+  5 goals                      0/708  (0%)
+  2goals or less               327/525  (62%)
+  5goals                       109/446  (24%)
 
 O/U result -> under 2.5 correct?
-  over                         293/516  (57%)
-  under                        214/437  (49%)
-  under confirmed              135/325  (42%)
+  over                         644/1175  (55%)
+  under                        380/782  (49%)
+  under confirmed              258/555  (46%)
 
 D69 side -> correct winner?
-  away/other                   1372/2312  (59%)
-  home                         553/1064  (52%)
+  away/other                   1949/3240  (60%)
+  home                         807/1580  (51%)
 

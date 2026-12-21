@@ -1,4 +1,1446 @@
 date,home,away,hg,ag
+2026-12-21,Ulinzi Stars,APS Bomet,3,1
+2026-12-21,Migori,Bandari,2,1
+2026-12-21,Shabana,KCB,0,1
+2026-12-21,Bac Ninh,Thanh Hoa,0,1
+2026-12-21,Police FC,Gor Mahia,2,2
+2026-12-21,Tusker,3K FC,0,0
+2026-12-21,Asteras Tripolis B,Panionios,0,2
+2026-12-21,Pyrgos,Panthrakikos,1,1
+2026-12-20,Kuching City FC,Selangor,0,2
+2026-12-20,Genclerbirligi,Corum,2,1
+2026-12-20,Vizela,Penafiel,3,2
+2026-12-20,Zira,Turan Tovuz,2,1
+2026-12-20,Kakamega Homeboyz,Nairobi United,0,1
+2026-12-20,Buriram,Lamphun Warrior,5,1
+2026-12-20,Chonburi,Ayutthaya Utd,1,1
+2026-12-20,Fiorentina,Bologna,1,3
+2026-12-20,Aberdeen,Celtic,0,3
+2026-12-20,Mombasa United,Posta Rangers,0,0
+2026-12-20,Ratchaburi,Pattani,2,0
+2026-12-20,Stuttgart II,Saarbrucken,0,2
+2026-12-20,Darmstadt,Greuther Furth,2,0
+2026-12-20,Hannover,Kaiserslautern,3,1
+2026-12-20,Heidenheim,Braunschweig,3,2
+2026-12-20,Panserraikos,Marko,1,1
+2026-12-20,Rayo Vallecano,Malaga,3,2
+2026-12-20,Albacete,Mallorca,1,1
+2026-12-20,Samsunspor,Gaziantep,1,1
+2026-12-20,Vaduz,Lugano,2,2
+2026-12-20,Leopards,Mathare Utd.,1,0
+2026-12-20,Colchester,Fleetwood,0,1
+2026-12-20,Zakynthos,Chrisoupolis,1,1
+2026-12-20,Cambuur,Groningen,1,2
+2026-12-20,Feyenoord,Twente,1,4
+2026-12-20,Torino,Cagliari,1,0
+2026-12-20,Venezia,Monza,1,2
+2026-12-20,Leixoes,SC Farense,1,0
+2026-12-20,Brighton,Ipswich,4,0
+2026-12-20,Nottingham,Everton,2,1
+2026-12-20,Sunderland,Crystal Palace,2,2
+2026-12-20,Catanzaro,Arezzo,1,1
+2026-12-20,Din. Zagreb,Hajduk Split,2,1
+2026-12-20,Freiburg,Stuttgart,2,1
+2026-12-20,Stade Marocain,USM Oujda,0,1
+2026-12-20,Rangers,Hearts,4,1
+2026-12-20,Tenerife,Oviedo,0,0
+2026-12-20,Nacional,Moreirense,1,1
+2026-12-20,Verl,TSV Havelse,4,3
+2026-12-20,Thun,Sion,0,1
+2026-12-20,Servette,Young Boys,1,2
+2026-12-20,Palermo,Entella,5,0
+2026-12-20,Union Berlin,Hoffenheim,1,5
+2026-12-20,Genoa,Udinese,0,2
+2026-12-20,Ittihad Khemisset,Chabab Benguerir,2,3
+2026-12-20,Alaves,Elche,2,0
+2026-12-20,Getafe,Levante,1,0
+2026-12-20,Egnatia,Dinamo City,1,1
+2026-12-20,Estrela,Maritimo,1,1
+2026-12-20,Dinamo Bucuresti,FC Rapid Bucuresti,1,2
+2026-12-20,Torreense,Feirense,1,1
+2026-12-20,Westerlo,Gent,3,2
+2026-12-20,PSV,Zwolle,1,0
+2026-12-20,Atalanta,Napoli,2,2
+2026-12-20,Cavalier,Dunbeholden,2,3
+2026-12-20,Humble Lions,Tivoli,0,1
+2026-12-20,Mount Pleasant,Tru-Juice,1,0
+2026-12-20,Treasure Beach,Molynes,0,3
+2026-12-20,Castellon,Granada CF,1,0
+2026-12-20,Santa Clara,Vitoria Guimaraes,1,1
+2026-12-20,Waterhouse,Portmore,2,0
+2026-12-19,Kyoto,Okayama,5,1
+2026-12-19,Nagoya Grampus,Sanfrecce Hiroshima,0,4
+2026-12-19,Avispa Fukuoka,Shimizu S-Pulse,1,1
+2026-12-19,V-Varen Nagasaki,Urawa Reds,1,1
+2026-12-19,Kashima Antlers,Verdy,2,1
+2026-12-19,Vissel Kobe,Yokohama F. Marinos,2,1
+2026-12-19,Gamba Osaka,Machida,1,0
+2026-12-19,Kawasaki Frontale,Kashiwa Reysol,4,0
+2026-12-19,Konyaspor,Eyupspor,1,0
+2026-12-19,Damascus Al Ahli,Al Karamah,1,1
+2026-12-19,Rayong FC,Bangkok Utd,2,1
+2026-12-19,Rudes,Gorica,1,2
+2026-12-19,Sepsi Sf. Gheorghe,Csikszereda M. Ciuc,4,1
+2026-12-19,Chiangrai Utd,Rasisalai Utd,0,1
+2026-12-19,Karlsruher SC,SG Dynamo Dresden,3,4
+2026-12-19,Wolfsburg,Arminia Bielefeld,1,1
+2026-12-19,Sisaket United,Sukhothai,0,0
+2026-12-19,Kuala Lumpur City,Terengganu,1,2
+2026-12-19,Brentford,Newcastle,1,4
+2026-12-19,KF Tirana,Vllaznia,1,1
+2026-12-19,Barnsley,Huddersfield,3,4
+2026-12-19,Sheffield Wed,Luton,1,1
+2026-12-19,Birmingham,West Ham,0,2
+2026-12-19,Bristol City,Cardiff,1,4
+2026-12-19,Millwall,Charlton,1,1
+2026-12-19,Swansea,Preston,1,1
+2026-12-19,Watford,Bolton,3,2
+2026-12-19,Northampton,Exeter,2,2
+2026-12-19,Prachuap,Uthai Thani,4,0
+2026-12-19,Cambrian United,Haverfordwest,0,3
+2026-12-19,Sevilla,Racing Santander,4,0
+2026-12-19,Sabadell,Las Palmas,2,1
+2026-12-19,Hapoel Tel Aviv,Hapoel Haifa,1,1
+2026-12-19,Kitara,Vipers,1,1
+2026-12-19,Duisburg,Alemannia Aachen,3,3
+2026-12-19,Hansa Rostock,Preussen Munster,0,1
+2026-12-19,Hoffenheim II,Wehen,1,0
+2026-12-19,Regensburg,Fortuna Koln,1,3
+2026-12-19,Kalamaria,Ellas Syrou,0,2
+2026-12-19,Niki Volos,Athens Kallithea,3,0
+2026-12-19,El Biar,Biskra,0,1
+2026-12-19,Khenchela,Rouisset,1,0
+2026-12-19,Mouloudia Oujda,KAC Kenitra,1,0
+2026-12-19,Sassuolo,Parma,4,1
+2026-12-19,Benevento,Pisa,4,1
+2026-12-19,Carrarese,Avellino,1,1
+2026-12-19,Juve Stabia,Mantova,1,2
+2026-12-19,L.R. Vicenza,Sudtirol,0,1
+2026-12-19,Padova,Cesena,2,0
+2026-12-19,Petrolul,FC Voluntari,4,1
+2026-12-19,Amarante,Chaves,0,2
+2026-12-19,Augsburg,Paderborn,3,2
+2026-12-19,Bayer Leverkusen,Eintracht Frankfurt,4,1
+2026-12-19,Elversberg,Hamburger SV,1,1
+2026-12-19,Chabab Mohammedia,US Boujaad,2,0
+2026-12-19,Olympique Khouribga,Yacoub El Mansour,2,1
+2026-12-19,Beveren,KV Mechelen,1,1
+2026-12-19,Bournemouth,Coventry,1,1
+2026-12-19,Leeds,Fulham,3,0
+2026-12-19,Dundee Utd,Kilmarnock,1,0
+2026-12-19,Hibernian,St Johnstone,2,2
+2026-12-19,Motherwell,Dundee FC,2,0
+2026-12-19,St. Mirren,Falkirk,2,2
+2026-12-19,Coleraine,Bangor FC Northern,4,0
+2026-12-19,Crusaders,Glentoran Northern,2,0
+2026-12-19,Dungannon,Ballymena Northern,1,0
+2026-12-19,Limavady,Larne Northern,0,1
+2026-12-19,Portadown,Carrick Rangers Northern,3,1
+2026-12-19,Linfield,Cliftonville Northern,3,1
+2026-12-19,AFC Wimbledon,Oxford Utd,0,1
+2026-12-19,Blackpool,Burton,0,1
+2026-12-19,Bromley,Bradford City,0,1
+2026-12-19,Leyton Orient,Notts County,0,1
+2026-12-19,Plymouth,Mansfield,2,2
+2026-12-19,Reading,Leicester,2,1
+2026-12-19,Wigan,Peterborough,1,1
+2026-12-19,Wycombe,Doncaster,0,1
+2026-12-19,Burnley,Stoke,3,3
+2026-12-19,Derby,Lincoln,1,1
+2026-12-19,Middlesbrough,Portsmouth,1,0
+2026-12-19,Southampton,Blackburn,3,2
+2026-12-19,Accrington,Chesterfield,3,1
+2026-12-19,Gillingham,Cheltenham,1,0
+2026-12-19,Grimsby,Barnet,1,1
+2026-12-19,Newport,Oldham,0,0
+2026-12-19,Port Vale,Rotherham,3,1
+2026-12-19,Rochdale,Bristol Rovers,1,0
+2026-12-19,Swindon,Tranmere,1,1
+2026-12-19,Walsall,Shrewsbury,1,2
+2026-12-19,York City,Crawley,4,1
+2026-12-19,Karditsa,AEL Larissa,0,2
+2026-12-19,Valencia,Espanyol,0,2
+2026-12-19,Ceuta,Eibar,0,2
+2026-12-19,Excelsior,AZ Alkmaar,1,3
+2026-12-19,Meppen,Ingolstadt,0,2
+2026-12-19,Ironi Tiberias,Kiryat Shmona,0,2
+2026-12-19,Maccabi Petah Tikva,Sakhnin,2,2
+2026-12-19,Galatasaray,Alanyaspor,1,1
+2026-12-19,UPDF,Blacks Power,2,2
+2026-12-19,Empoli,Sampdoria,2,0
+2026-12-19,AC Milan,Como,1,1
+2026-12-19,Grasshoppers,Luzern,3,2
+2026-12-19,Lausanne,St. Gallen,2,2
+2026-12-19,Cercle Brugge KSV,Waregem,3,3
+2026-12-19,Osasuna,Villarreal,1,3
+2026-12-19,Burgos CF,Girona,3,1
+2026-12-19,Real Sociedad B,Cordoba,2,2
+2026-12-19,RB Leipzig,Dortmund,2,0
+2026-12-19,Liverpool,Tottenham,2,1
+2026-12-19,AF Elbasani,Teuta,1,1
+2026-12-19,Netanya,Beitar Jerusalem,3,1
+2026-12-19,Sittard,Sparta Rotterdam,1,2
+2026-12-19,Alverca,Gil Vicente,0,1
+2026-12-19,Ascoli,Modena,0,2
+2026-12-19,Almere City,Vitesse,0,1
+2026-12-19,Bochum,Magdeburg,2,3
+2026-12-19,Charleroi,Genk,2,3
+2026-12-19,Lommel SK,RAAL La Louviere,3,3
+2026-12-19,AS Roma,Juventus,0,3
+2026-12-19,Utrecht,Heerenveen,0,0
+2026-12-19,Barcelona,Real Sociedad,3,0
+2026-12-19,Almeria,Valladolid,1,3
+2026-12-19,Arouca,Casa Pia,1,1
+2026-12-18,Saoura,Temouchent,4,1
+2026-12-18,Express,Police,2,2
+2026-12-18,Al Shorta,Al Jaish,1,0
+2026-12-18,Amedspor,Goztepe,3,0
+2026-12-18,Istra 1961,Osijek,1,3
+2026-12-18,Frosinone,Lazio,2,6
+2026-12-18,Cottbus,Holstein Kiel,1,0
+2026-12-18,Viktoria Koln,Mannheim,1,0
+2026-12-18,CFR Cluj,Corvinul,1,1
+2026-12-18,De Graafschap,Heracles,0,3
+2026-12-18,Dordrecht,Den Bosch,2,2
+2026-12-18,FC Volendam,FC Emmen,1,1
+2026-12-18,Telstar,Willem II,2,0
+2026-12-18,Verona,Cremonese,2,2
+2026-12-18,Bayern Munich,Werder Bremen,2,0
+2026-12-18,Airbus,Llandudno,2,0
+2026-12-18,Ammanford,Barry,0,2
+2026-12-18,Briton Ferry,Caernarfon,2,1
+2026-12-18,Flint,Trefelin,3,1
+2026-12-18,Penybont,Holywell,3,2
+2026-12-18,Cambridge Utd,Stevenage,1,0
+2026-12-18,Antwerp,Leuven,1,0
+2026-12-18,Lecce,Inter,1,5
+2026-12-18,West Brom,Sheffield Utd,2,0
+2026-12-18,Al Taliya,Al Ittihad Aleppo,1,1
+2026-12-18,Tishreen,Al Nawaeir,1,1
+2026-12-18,Homs Al Fidaa,Al Wahda,1,1
+2026-12-18,Hapoel Jerusalem,Hapoel Petah Tikva,0,1
+2026-12-18,Viettel,Gia Lai,1,1
+2026-12-18,Kataka,Kigezi HomeBoyz,1,2
+2026-12-18,NEC FC,Entebbe UPPC,1,2
+2026-12-18,URA SC,Mbarara City,4,2
+2026-12-18,Al Khaleej,Al Diriyah Saudi,1,5
+2026-12-18,Olympique Akbou,ES Setif,2,1
+2026-12-18,Al Taawon,Al Faisaly Saudi,2,0
+2026-12-17,Sabah FC,Sumqayit,5,0
+2026-12-17,APS Bomet,Tusker,1,0
+2026-12-17,Bandari,Mara Sugar,1,0
+2026-12-17,3K FC,Shabana,0,1
+2026-12-17,BUL,Maroons,0,0
+2026-12-17,Ntugasaze,Lugazi,0,0
+2026-12-17,Qarabag,Kapaz,1,1
+2026-12-17,Al Riyadh,Al Ittihad Saudi,0,2
+2026-12-17,Al Hilal,Abha Saudi,1,0
+2026-12-17,Horriya,Qamishli,5,1
+2026-12-17,Wisla Plock,Lech Poznan,1,1
+2026-12-17,Crewe,Salford,1,1
+2026-12-16,Mathare Utd.,Mombasa United,1,0
+2026-12-16,Gamba Osaka,Kashiwa Reysol,1,0
+2026-12-16,Kashima Antlers,Machida,1,0
+2026-12-16,Havadar SC,Naft Gachsaran,1,1
+2026-12-16,Novin Ahvaz,Mes Kerman,1,2
+2026-12-16,Posta Rangers,Migori,2,1
+2026-12-16,Mes Rafsanjan,Saipa,1,1
+2026-12-16,Ario Eslamshahr,Shahin Bandar Ameri,0,0
+2026-12-16,Pars Janoobi Jam,Niroye Zamini,2,0
+2026-12-16,Nairobi United,Leopards,2,1
+2026-12-16,Naft Bandar Abbas,Shenavarsazi Qeshm,0,0
+2026-12-16,Al Fateh,Al Kholood Saudi,1,2
+2026-12-16,Al Fayha,Al Nassr Saudi,2,4
+2026-12-16,Jagiellonia,Pogon Szczecin,1,0
+2026-12-15,Al Hazem,Al Qadsiah Saudi,1,6
+2026-12-15,Express,URA SC,1,0
+2026-12-15,Al Ahli SC,Al Ettifaq Saudi,3,1
+2026-12-15,USM Alger,ASO Chlef,2,2
+2026-12-15,Peterborough,Notts County,1,4
+2026-12-15,Doncaster,Oxford Utd,1,0
+2026-12-15,Colchester,Port Vale,2,1
+2026-12-14,Van,Alashkert,2,2
+2026-12-14,Obolon,Epitsentr,3,1
+2026-12-14,Ararat-Armenia,Ararat,2,0
+2026-12-14,Mbeya City,Coastal Union,1,1
+2026-12-14,Karditsa,Chrisoupolis,2,1
+2026-12-14,Kataka,Ntugasaze,1,2
+2026-12-14,Police,BUL,1,2
+2026-12-14,Ben Aknoun,MC Alger,0,0
+2026-12-14,Karpaty Lviv,Kryvbas,2,2
+2026-12-14,Azam,Dodoma Jiji,1,0
+2026-12-14,Atalanta,Genoa,3,0
+2026-12-14,Benfica B,Vizela,3,2
+2026-12-14,Teplice,Sparta Prague Czech,3,1
+2026-12-14,Beitar Jerusalem,Hapoel Tel Aviv,1,0
+2026-12-14,Felgueiras,Torreense,1,1
+2026-12-14,FC Emmen,Helmond,2,3
+2026-12-14,FC Volendam,Eindhoven FC,4,0
+2026-12-14,Eldense,Andorra,1,2
+2026-12-14,Sochaux,Montpellier,0,0
+2026-12-14,Juventus,Monza,1,2
+2026-12-14,Espanyol,Celta Vigo,1,1
+2026-12-14,Benfica,Braga,3,2
+2026-12-13,Sanfrecce Hiroshima,Kashima Antlers,3,1
+2026-12-13,Marsaxlokk,Floriana,1,1
+2026-12-13,Kocaelispor,Genclerbirligi,2,1
+2026-12-13,Kalamaria,AEL Larissa,0,1
+2026-12-13,Kolos Kovalivka,FK Zorya Luhansk,0,2
+2026-12-13,SC Farense,Amarante,0,2
+2026-12-13,Sporting CP B,Academica,2,3
+2026-12-13,Shabana,Bandari,1,0
+2026-12-13,Sileks,Arsimi North,0,3
+2026-12-13,Bangkok Utd,Chonburi,0,2
+2026-12-13,Pattani,Rayong FC,2,2
+2026-12-13,Taichung Rock,AC Taipei,2,3
+2026-12-13,PSV,Telstar,4,1
+2026-12-13,Korona Kielce,Jagiellonia,2,1
+2026-12-13,Lazio,AS Roma,2,1
+2026-12-13,Uthai Thani,Pathum United,0,1
+2026-12-13,Sigma Olomouc,Slovacko Czech,1,2
+2026-12-13,Qarabag,Zira,2,0
+2026-12-13,Pyunik Yerevan,Syunik,4,1
+2026-12-13,Zakynthos,Panthrakikos,0,0
+2026-12-13,Bregalnica Stip,Tikves North,1,0
+2026-12-13,Rasisalai Utd,Sisaket United,0,1
+2026-12-13,DPMM,Melaka FC,4,3
+2026-12-13,Anderlecht,Charleroi,3,0
+2026-12-13,Bochum,Heidenheim,4,2
+2026-12-13,Greuther Furth,Wolfsburg,0,2
+2026-12-13,Panionios,Ellas Syrou,2,0
+2026-12-13,Hibernians,Sliema,2,2
+2026-12-13,Goztepe,Konyaspor,3,1
+2026-12-13,Mashujaa,Namungo,0,4
+2026-12-13,Luzern,Servette,4,2
+2026-12-13,Leopards,APS Bomet,0,1
+2026-12-13,Blacks Power,Lugazi,1,1
+2026-12-13,Maroons,Mbarara City,1,0
+2026-12-13,Olympiacos Piraeus B,Pyrgos,5,2
+2026-12-13,Groningen,Feyenoord,6,5
+2026-12-13,Willem II,Den Haag,0,0
+2026-12-13,Grazer AK,Sturm Graz,1,3
+2026-12-13,Salzburg,Wolfsberger AC,2,2
+2026-12-13,Cracovia,Lech Poznan,1,4
+2026-12-13,Inter,Torino,3,3
+2026-12-13,Lorient,Lille,2,0
+2026-12-13,Arsenal,Bournemouth,4,1
+2026-12-13,Brighton,Everton,2,1
+2026-12-13,Sunderland,Nottingham,2,2
+2026-12-13,Cremonese,Carrarese,2,2
+2026-12-13,Entella,Arezzo,0,1
+2026-12-13,Sudtirol,Verona,1,0
+2026-12-13,Hajduk Split,Rijeka,0,2
+2026-12-13,Erbil,Al Naft,2,0
+2026-12-13,Buducnost,Mladost DG,0,0
+2026-12-13,FC Gandzasar,Noah,1,3
+2026-12-13,Lincoln,Norwich,2,2
+2026-12-13,Mainz,Freiburg,1,4
+2026-12-13,KAC Kenitra,Chabab Mohammedia,1,1
+2026-12-13,Sabah FC,Safa Baku,0,0
+2026-12-13,Club Brugge KV,Westerlo,2,1
+2026-12-13,Partizani,Vora,4,1
+2026-12-13,Vllaznia,Egnatia,2,2
+2026-12-13,Hearts,Motherwell,3,0
+2026-12-13,Doqarah,Al Faisaly Amman,0,3
+2026-12-13,Granada CF,Girona,0,0
+2026-12-13,Casa Pia,Nacional,0,1
+2026-12-13,Moreirense,Famalicao,2,2
+2026-12-13,Ingolstadt,Fortuna Koln,2,0
+2026-12-13,Lugano,Thun,2,1
+2026-12-13,Sion,Basel,3,2
+2026-12-13,FC Voluntari,Dinamo Bucuresti,0,2
+2026-12-13,Bodo/Glimt,Sarpsborg 08,1,0
+2026-12-13,Brann,Aalesund,0,2
+2026-12-13,Fredrikstad,Molde,2,2
+2026-12-13,Lillestrom,Tromso,0,3
+2026-12-13,Rosenborg,KFUM Oslo,5,1
+2026-12-13,Sandefjord,Valerenga,3,0
+2026-12-13,Start,Kristiansund,1,3
+2026-12-13,Viking,HamKam,3,0
+2026-12-13,Fenerbahce,Trabzonspor,3,1
+2026-12-13,LASK,Austria Vienna,4,1
+2026-12-13,Geita Gold,JKT Tanzania,2,1
+2026-12-13,Rennes,Monaco,4,2
+2026-12-13,Avellino,Empoli,4,3
+2026-12-13,Coventry,Aston Villa,0,6
+2026-12-13,Hoffenheim,Bayern Munich,3,1
+2026-12-13,Al Zawraa,Newroz,2,1
+2026-12-13,Parma,Fiorentina,1,0
+2026-12-13,Slavia Prague,Liberec Czech,1,2
+2026-12-13,Osijek,Varazdin,2,1
+2026-12-13,Yacoub El Mansour,Chabab Atlas Khenifra,2,1
+2026-12-13,Real Sociedad,Getafe,2,0
+2026-12-13,Cordoba,Castellon,1,4
+2026-12-13,Mallorca,Burgos CF,1,0
+2026-12-13,Vitoria Guimaraes,Alverca,2,1
+2026-12-13,Hansa Rostock,Verl,1,1
+2026-12-13,Modena,Catanzaro,1,0
+2026-12-13,Werder Bremen,Bayer Leverkusen,0,3
+2026-12-13,FC Rapid Bucuresti,UTA Arad,2,2
+2026-12-13,Ajax,Cambuur,2,1
+2026-12-13,Napoli,AC Milan,1,1
+2026-12-13,Real Madrid,Osasuna,5,0
+2026-12-13,Valladolid,Tenerife,2,1
+2026-12-13,Tivoli,Portmore,1,2
+2026-12-13,Treasure Beach,Mount Pleasant,1,7
+2026-12-13,FC Porto,Estrela,3,2
+2026-12-13,San Luis,Antofagasta,0,0
+2026-12-13,Okayama,Kashiwa Reysol,0,0
+2026-12-13,Avispa Fukuoka,FC Tokyo,1,3
+2026-12-13,Urawa Reds,Kawasaki Frontale,0,3
+2026-12-12,Gwangju FC,Seoul E-Land South,2,1
+2026-12-12,Sardarapat,Shirak Gyumri,1,0
+2026-12-12,Feirense,Leiria,0,0
+2026-12-12,Dyn. Kyiv,Livyi Bereg,1,0
+2026-12-12,LNZ Cherkasy,Bukovyna,2,1
+2026-12-12,Al Nawaeir,Horriya,0,0
+2026-12-12,Fountain Gate,Polisi Tanzania,0,0
+2026-12-12,Mathare Utd.,Nairobi United,1,3
+2026-12-12,Lamphun Warrior,Prachuap,2,3
+2026-12-12,Vardar,FK Skopje North,4,0
+2026-12-12,Urartu,BKMA,2,1
+2026-12-12,Sukhothai,Chiangrai Utd,2,2
+2026-12-12,Braunschweig,Karlsruher SC,4,2
+2026-12-12,Holstein Kiel,Hannover,4,0
+2026-12-12,Al Gharraf,Zakho,1,1
+2026-12-12,Ulinzi Stars,KCB,0,3
+2026-12-12,Port FC,Ratchaburi,2,0
+2026-12-12,Struga,Bashkimi North,4,1
+2026-12-12,Csikszereda M. Ciuc,Farul Constanta,2,1
+2026-12-12,Burton,Reading,2,5
+2026-12-12,Stevenage,Stockport County,1,1
+2026-12-12,Preston,Middlesbrough,1,3
+2026-12-12,Stoke,West Brom,1,0
+2026-12-12,Chesterfield,Grimsby,1,0
+2026-12-12,Tranmere,York City,3,1
+2026-12-12,Selangor,Negeri Sembilan,6,1
+2026-12-12,Ayutthaya Utd,Buriram,1,1
+2026-12-12,Asteras Tripolis B,Marko,1,1
+2026-12-12,Levante,Alaves,3,3
+2026-12-12,Leganes,Ceuta,3,3
+2026-12-12,Red Star,Grenoble,1,0
+2026-12-12,Sakhnin,Netanya,0,0
+2026-12-12,Alanyaspor,Samsunspor,1,2
+2026-12-12,Al Arabi Irbid,Al Ramtha,1,2
+2026-12-12,Mannheim,Regensburg,1,0
+2026-12-12,Saarbrucken,Wurzburger Kickers,3,1
+2026-12-12,TSV Havelse,Hoffenheim II,1,0
+2026-12-12,Wehen,Stuttgart II,3,1
+2026-12-12,Mara Sugar,Gor Mahia,0,1
+2026-12-12,Panserraikos,Niki Volos,1,1
+2026-12-12,Wieczysta Krakow,Radomiak Radom,2,1
+2026-12-12,Cagliari,Venezia,0,0
+2026-12-12,Juve Stabia,Padova,2,1
+2026-12-12,Mantova,Benevento,1,1
+2026-12-12,Pisa,Ascoli,1,1
+2026-12-12,Penafiel,Leixoes,1,1
+2026-12-12,Artis Brno,Ostrava Czech,1,4
+2026-12-12,Mlada Boleslav,FK Pardubice Czech,1,1
+2026-12-12,Hamrun,Valletta,0,0
+2026-12-12,Gorica,Istra 1961,2,0
+2026-12-12,Diyala,Al Shorta,2,1
+2026-12-12,Al Ettifaq,Al Hazem Saudi,2,1
+2026-12-12,Dortmund,Augsburg,4,2
+2026-12-12,Paderborn,Elversberg,1,4
+2026-12-12,Stuttgart,Union Berlin,2,1
+2026-12-12,Skalica,Komarno,3,1
+2026-12-12,Trnava,Ruzomberok,3,2
+2026-12-12,US Boujaad,Olympique Khouribga,0,0
+2026-12-12,USM Oujda,Ittihad Khemisset,0,0
+2026-12-12,Wydad Fes,Stade Marocain,0,0
+2026-12-12,Kortrijk,Lommel SK,1,1
+2026-12-12,Ballymena,Limavady Northern,2,2
+2026-12-12,Carrick Rangers,Dungannon Northern,2,2
+2026-12-12,Cliftonville,Coleraine Northern,1,3
+2026-12-12,Larne,Crusaders Northern,3,0
+2026-12-12,Fulham,Brentford,0,2
+2026-12-12,Ipswich,Newcastle,0,3
+2026-12-12,Liverpool,Leeds,0,0
+2026-12-12,Dundee Utd,St. Mirren,0,2
+2026-12-12,Falkirk,Aberdeen,0,0
+2026-12-12,Kilmarnock,Dundee FC,3,1
+2026-12-12,Bradford City,AFC Wimbledon,2,1
+2026-12-12,Doncaster,Bromley,1,1
+2026-12-12,Huddersfield,Leyton Orient,1,0
+2026-12-12,Luton,Wigan,1,3
+2026-12-12,Mansfield,Wycombe,0,1
+2026-12-12,Notts County,Plymouth,1,0
+2026-12-12,Oxford Utd,Blackpool,3,1
+2026-12-12,Peterborough,Barnsley,0,0
+2026-12-12,Blackburn,Derby,0,1
+2026-12-12,Cardiff,Southampton,4,1
+2026-12-12,Charlton,Swansea,1,1
+2026-12-12,Portsmouth,Birmingham,0,1
+2026-12-12,Sheffield Utd,Burnley,3,0
+2026-12-12,West Ham,Bristol City,2,0
+2026-12-12,Barnet,Northampton,1,0
+2026-12-12,Bristol Rovers,Accrington,0,2
+2026-12-12,Cheltenham,Crewe,4,2
+2026-12-12,Crawley,Newport,2,2
+2026-12-12,Exeter,Rochdale,3,2
+2026-12-12,Fleetwood,Swindon,2,0
+2026-12-12,Oldham,Gillingham,3,1
+2026-12-12,Rotherham,Walsall,0,2
+2026-12-12,Salford,Colchester,1,0
+2026-12-12,Shrewsbury,Port Vale,2,3
+2026-12-12,Villarreal,Rayo Vallecano,2,0
+2026-12-12,Estoril,Santa Clara,2,0
+2026-12-12,Utrecht,Sittard,1,0
+2026-12-12,Hap. Ramat Gan,Maccabi Haifa,0,2
+2026-12-12,Preussen Munster,Meppen,2,1
+2026-12-12,Tirol,Altach,0,3
+2026-12-12,Kiryat Shmona,Maccabi Petah Tikva,0,0
+2026-12-12,Al Nassr,Al Shabab Saudi,2,1
+2026-12-12,Eyupspor,Galatasaray,0,4
+2026-12-12,Shabab Al Ordon,Al Jazeera Amman,0,2
+2026-12-12,Al Ittihad Aleppo,Hottin,3,0
+2026-12-12,PSG,Paris FC,2,0
+2026-12-12,Cesena,Palermo,0,1
+2026-12-12,Al Quwa Al Jawiya,Al Kahraba,0,1
+2026-12-12,Lecce,Sassuolo,0,1
+2026-12-12,St. Gallen,Vaduz,1,2
+2026-12-12,Zurich,Grasshoppers,2,2
+2026-12-12,Hradec Kralove,Zbrojovka Brno Czech,1,2
+2026-12-12,Podbrezova,Zilina,0,2
+2026-12-12,Maccabi Tel Aviv,Hapoel Jerusalem,0,0
+2026-12-12,RAAL La Louviere,Antwerp,2,2
+2026-12-12,Malaga,Barcelona,0,6
+2026-12-12,Oviedo,Real Sociedad B,2,1
+2026-12-12,Manchester City,Chelsea,3,3
+2026-12-12,Teuta,Dinamo City,1,0
+2026-12-12,Maritimo,Rio Ave,1,2
+2026-12-12,FCSB,Sepsi Sf. Gheorghe,3,0
+2026-12-12,Glentoran,Portadown Northern,4,0
+2026-12-12,Sampdoria,L.R. Vicenza,2,1
+2026-12-12,SK Rapid,Ried,4,0
+2026-12-12,Metz,Reims,1,2
+2026-12-12,Young Boys,Lausanne,5,1
+2026-12-12,SG Dynamo Dresden,Cottbus,3,0
+2026-12-12,Angers,Strasbourg,1,0
+2026-12-12,Brest,Troyes,0,1
+2026-12-12,Le Havre,Le Mans,2,0
+2026-12-12,Nice,Lens,1,2
+2026-12-12,Beveren,Cercle Brugge KSV,3,0
+2026-12-12,Como,Bologna,2,1
+2026-12-12,Zwolle,Excelsior,0,2
+2026-12-12,Betis,Racing Santander,1,1
+2026-12-12,Gil Vicente,Sporting CP,0,4
+2026-12-12,Shimizu S-Pulse,Vissel Kobe,3,2
+2026-12-12,Gamba Osaka,Verdy,1,0
+2026-12-11,Pamba,Kagera Sugar,0,0
+2026-12-11,Posta Rangers,Kakamega Homeboyz,1,0
+2026-12-11,Al Qadsiah,Al Fateh Saudi,2,1
+2026-12-11,Al Karkh,Al Minaa,0,2
+2026-12-11,Al Karamah,Al Taliya,4,1
+2026-12-11,Mombasa United,3K FC,1,3
+2026-12-11,Hapoel Petah Tikva,Ironi Tiberias,3,3
+2026-12-11,Shkendija,Shkendija Haracine North,4,1
+2026-12-11,Al Buqaa,Al Hussein,1,1
+2026-12-11,Police FC,Tusker,1,1
+2026-12-11,Terengganu,Kelantan Red Warrior,4,2
+2026-12-11,Singida Black Stars,Young Africans,0,7
+2026-12-11,Duhok,Naft Missan,1,1
+2026-12-11,Al Kholood,Al Hilal Saudi,2,2
+2026-12-11,Al Wehdat,Al Salt,0,1
+2026-12-11,Al Wahda,Al Shorta,0,5
+2026-12-11,Al Karma,Al Talaba,1,0
+2026-12-11,Mosta,Gzira,1,4
+2026-12-11,Entebbe UPPC,Kitara,3,0
+2026-12-11,Corum,Amedspor,0,4
+2026-12-11,Al Ittihad,Al Ahli SC Saudi,1,1
+2026-12-11,Arminia Bielefeld,Kaiserslautern,2,2
+2026-12-11,Magdeburg,Nurnberg,1,1
+2026-12-11,De Graafschap,Dordrecht,2,0
+2026-12-11,Heracles,FC Volendam,4,0
+2026-12-11,Vitesse,Helmond,4,0
+2026-12-11,Boulogne,Rodez,3,2
+2026-12-11,Guingamp,Dijon,0,1
+2026-12-11,Laval,Dunkerque,2,4
+2026-12-11,Nancy,Clermont,1,1
+2026-12-11,Nantes,Annecy,2,2
+2026-12-11,Hamburger SV,Schalke,1,3
+2026-12-11,Legia,Pogon Szczecin,1,1
+2026-12-11,Almeria,Albacete,3,3
+2026-12-11,Bangor FC,Linfield Northern,1,1
+2026-12-11,Genk,Leuven,0,2
+2026-12-11,Auxerre,Toulouse,1,1
+2026-12-11,Udinese,Frosinone,2,3
+2026-12-11,Bolton,Wrexham,1,0
+2026-12-11,Elche,Sevilla,0,0
+2026-12-11,Academico Viseu,Arouca,1,1
+2026-12-11,Sabah,Kuala Lumpur City,0,2
+2026-12-11,Al Karamah,Al Taliya,4,1
+2026-12-11,Al Wahda,Al Shorta,0,5
+2026-12-11,Singida Black Stars,Young Africans,0,7
+2026-12-10,Al Jaish,Damascus Al Ahli,2,1
+2026-12-10,Qamishli,Homs Al Fidaa,2,0
+2026-12-10,Al Mosul,Ghaz Al Shamal,0,0
+2026-12-10,Abha,Al Riyadh Saudi,0,0
+2026-12-10,Blacks Power,Kataka,1,1
+2026-12-10,Lugazi,UPDF,1,0
+2026-12-10,Jezero,Mornar Bar,1,1
+2026-12-10,Al Golan,Karbala,2,3
+2026-12-10,Al Faisaly,Al Khaleej Saudi,3,1
+2026-12-10,Al Diriyah,Al Fayha Saudi,1,1
+2026-12-10,MC Alger,ES Setif,1,1
+2026-12-10,Leicester,Sheffield Wed,2,0
+2026-12-10,Qamishli,Homs Al Fidaa,2,0
+2026-12-09,Seoul E-Land,Gwangju FC South,1,1
+2026-12-09,Obolon,Kryvbas,2,0
+2026-12-09,Kolos Kovalivka,Polissya Zhytomyr,1,2
+2026-12-09,Petrovac,Bokelj,2,0
+2026-12-09,Police,Maroons,1,1
+2026-12-09,Mbarara City,Express,0,0
+2026-12-09,Azam,Mashujaa,4,0
+2026-12-09,Sutjeska,Buducnost,0,1
+2026-12-09,URA SC,BUL,0,0
+2026-12-09,Verona,Avellino,1,0
+2026-12-09,Arezzo,Cesena,2,1
+2026-12-09,Catanzaro,Entella,3,1
+2026-12-09,Empoli,Sudtirol,0,2
+2026-12-09,Palermo,Cremonese,2,2
+2026-12-09,Derby,Bristol City,3,0
+2026-12-09,Lincoln,Stoke,2,0
+2026-12-09,Preston,Portsmouth,0,1
+2026-12-09,Holywell,Llandudno,1,1
+2026-12-09,Andorra,Mallorca,1,0
+2026-12-09,Castellon,Eibar,2,0
+2026-12-09,Granada CF,Tenerife,0,2
+2026-12-09,Southampton,Burnley,1,1
+2026-12-09,Antofagasta,San Luis,1,2
+2026-12-08,Benevento,Padova,3,1
+2026-12-08,Mladost DG,Otrant,1,1
+2026-12-08,Kigezi HomeBoyz,Ntugasaze,2,2
+2026-12-08,Carrarese,Pisa,2,0
+2026-12-08,L.R. Vicenza,Mantova,1,4
+2026-12-08,Ascoli,Juve Stabia,3,3
+2026-12-08,Sampdoria,Modena,1,0
+2026-12-08,Blackburn,Norwich,2,2
+2026-12-08,Millwall,Sheffield Utd,2,2
+2026-12-08,Swansea,Bolton,1,2
+2026-12-08,West Brom,Cardiff,1,1
+2026-12-08,Wrexham,Charlton,2,0
+2026-12-08,Larne,Dungannon Northern,1,1
+2026-12-08,Birmingham,Watford,3,3
+2026-12-08,West Ham,Middlesbrough,0,2
+2026-12-07,Shkendija Haracine,Vardar North,0,2
+2026-12-07,FK Zorya Luhansk,Kudrivka,3,0
+2026-12-07,Veres-Rivne,Livyi Bereg,3,2
+2026-12-07,Radnicki Nis,IMT Novi Beograd,3,2
+2026-12-07,Tikves,Sileks North,0,2
+2026-12-07,Prachuap,Pathum United,1,1
+2026-12-07,Vora,AF Elbasani,1,2
+2026-12-07,Kitara,Mbarara City,1,1
+2026-12-07,Chrisoupolis,Kalamaria,3,0
+2026-12-07,Pyrgos,Athens Kallithea,1,1
+2026-12-07,Abha,Al Kholood Saudi,1,1
+2026-12-07,Sepsi Sf. Gheorghe,Corvinul,0,2
+2026-12-07,Venezia,Sassuolo,2,1
+2026-12-07,Cordoba,Las Palmas,4,1
+2026-12-07,Dinamo City,Vllaznia,3,0
+2026-12-07,Netanya,Maccabi Petah Tikva,3,1
+2026-12-07,Leiria,Chaves,2,4
+2026-12-07,Viborg,Sonderjyske,2,0
+2026-12-07,Sakhnin,Hapoel Tel Aviv,0,0
+2026-12-07,Dordrecht,Vitesse,2,1
+2026-12-07,Rodez,Reims,0,1
+2026-12-07,Fiorentina,Cagliari,3,1
+2026-12-07,Hibernian,Rangers,1,2
+2026-12-07,Sevilla,Malaga,6,1
+2026-12-07,Alverca,Moreirense,4,2
+2026-12-07,Molynes,Humble Lions,6,1
+2026-12-06,Sanfrecce Hiroshima,Vissel Kobe,0,1
+2026-12-06,Daejeon,Ulsan HD South,3,1
+2026-12-06,Gangwon,Seoul South,1,1
+2026-12-06,Jeonbuk,Incheon South,2,1
+2026-12-06,Gamba Osaka,Yokohama F. Marinos,0,0
+2026-12-06,Kashiwa Reysol,Avispa Fukuoka,1,0
+2026-12-06,Machida,Okayama,1,1
+2026-12-06,Taipower,Taichung Rock,1,0
+2026-12-06,Yenisey,Ural,0,0
+2026-12-06,Gzira,Birkirkara,0,0
+2026-12-06,Erzurumspor,Kocaelispor,2,2
+2026-12-06,Niki Volos,Marko,1,1
+2026-12-06,Portimonense,Felgueiras,0,0
+2026-12-06,3K FC,Mathare Utd.,0,0
+2026-12-06,Bandari,Police FC,0,1
+2026-12-06,Song Lam Nghe An,Thanh Hoa,0,0
+2026-12-06,Arsimi,Struga North,1,3
+2026-12-06,Chiangrai Utd,Ayutthaya Utd,1,1
+2026-12-06,Heerenveen,Cambuur,2,1
+2026-12-06,Genoa,Torino,2,2
+2026-12-06,Fakel Voronezh,FK Rostov,2,2
+2026-12-06,Ratchaburi,Uthai Thani,2,2
+2026-12-06,Ararat,Noah,0,2
+2026-12-06,APS Bomet,Posta Rangers,2,2
+2026-12-06,Kakamega Homeboyz,Migori,1,1
+2026-12-06,Tusker,Mombasa United,2,0
+2026-12-06,Tekstilshtik,Neftekhimik,2,2
+2026-12-06,Zakynthos,Olympiacos Piraeus B,0,1
+2026-12-06,Bashkimi,Shkendija North,1,0
+2026-12-06,Buriram,Port FC,1,1
+2026-12-06,Burnley,Preston,1,1
+2026-12-06,Regensburg,Preussen Munster,1,1
+2026-12-06,UTA Arad,FC Voluntari,1,0
+2026-12-06,Darmstadt,Braunschweig,1,0
+2026-12-06,St. Pauli,Heidenheim,2,1
+2026-12-06,Wolfsburg,Magdeburg,0,3
+2026-12-06,AEL Larissa,Panionios,1,1
+2026-12-06,Osasuna,Elche,2,0
+2026-12-06,Midtjylland,Silkeborg,3,1
+2026-12-06,Nordsjaelland,Lyngby,0,0
+2026-12-06,Genclerbirligi,Eyupspor,0,0
+2026-12-06,Basel,Servette,1,1
+2026-12-06,Gor Mahia,Leopards,1,0
+2026-12-06,Nairobi United,Ulinzi Stars,2,2
+2026-12-06,R. Volgograd,Shinnik Yaroslavl,0,0
+2026-12-06,Sarpsborg 08,Brann,3,2
+2026-12-06,Ried,Tirol,4,2
+2026-12-06,Heracles,FC Emmen,7,0
+2026-12-06,Ajax,Utrecht,4,0
+2026-12-06,Pogon Szczecin,Gornik Zabrze,0,2
+2026-12-06,Lazio,Atalanta,2,2
+2026-12-06,Avellino,Sudtirol,1,1
+2026-12-06,Cremonese,Catanzaro,1,1
+2026-12-06,Vizela,SC Farense,0,1
+2026-12-06,Varazdin,Gorica,0,0
+2026-12-06,Everton,Fulham,2,2
+2026-12-06,Newcastle,Sunderland,0,1
+2026-12-06,Marsaxlokk,Valletta,0,2
+2026-12-06,Mladost,Zemun,0,2
+2026-12-06,Shirak Gyumri,Van,0,0
+2026-12-06,Sumqayit,Turan Tovuz,1,2
+2026-12-06,Schalke,Dortmund,0,1
+2026-12-06,Chabab Mohammedia,Wydad Fes,2,1
+2026-12-06,Stade Marocain,KAC Kenitra,1,0
+2026-12-06,KF Tirana,Partizani,0,2
+2026-12-06,Castellon,Almeria,2,0
+2026-12-06,Estrela,Gil Vicente,1,0
+2026-12-06,Rio Ave,Casa Pia,2,2
+2026-12-06,Hoffenheim II,Saarbrucken,2,1
+2026-12-06,Lausanne,Sion,2,2
+2026-12-06,St. Gallen,Grasshoppers,3,1
+2026-12-06,NAC Breda,FC Volendam,0,1
+2026-12-06,Spartak Varna,Botev Plovdiv,0,2
+2026-12-06,KFUM Oslo,Fredrikstad,2,1
+2026-12-06,Kristiansund,Lillestrom,4,0
+2026-12-06,Tromso,Start,5,0
+2026-12-06,Trabzonspor,Corum,3,0
+2026-12-06,Sturm Graz,Austria Vienna,1,0
+2026-12-06,Kagera Sugar,Namungo,1,2
+2026-12-06,Vojvodina,Novi Pazar,2,3
+2026-12-06,Rennes,Brest,4,3
+2026-12-06,Verona,Palermo,2,2
+2026-12-06,Elversberg,Stuttgart,5,2
+2026-12-06,Tottenham,Arsenal,1,1
+2026-12-06,Piast Gliwice,Jagiellonia,0,1
+2026-12-06,Krasnodar,Rubin Kazan,1,0
+2026-12-06,Mosta,Zabbar,1,3
+2026-12-06,Juventus,Udinese,4,0
+2026-12-06,Ostrava,Hradec Kralove Czech,0,1
+2026-12-06,Din. Zagreb,Osijek,7,0
+2026-12-06,Ceuta,Albacete,0,0
+2026-12-06,Getafe,Valencia,0,3
+2026-12-06,Estoril,Vitoria Guimaraes,0,0
+2026-12-06,Kabylie,Ben Aknoun,3,0
+2026-12-06,Torreense,Sporting CP B,3,2
+2026-12-06,HamKam,Sandefjord,3,3
+2026-12-06,Alemannia Aachen,TSV Havelse,5,1
+2026-12-06,Entella,Empoli,1,1
+2026-12-06,Marseille,Nice,1,0
+2026-12-06,AC Milan,Parma,1,0
+2026-12-06,Girona,Valladolid,2,0
+2026-12-06,Tru-Juice,Arnett Gardens,2,0
+2026-12-06,Montego Bay,Treasure Beach,9,0
+2026-12-06,Tivoli,Waterhouse,1,1
+2026-12-06,Famalicao,Academico Viseu,3,1
+2026-12-06,Cobresal,Colo Colo,1,0
+2026-12-06,O'Higgins,Coquimbo,2,1
+2026-12-06,Antofagasta,San Marcos de Arica,1,0
+2026-12-06,San Luis,Recoleta,1,1
+2026-12-05,Urawa Reds,Nagoya Grampus,0,0
+2026-12-05,Verdy,Kyoto,1,0
+2026-12-05,Anyang,Gwangju FC South,1,0
+2026-12-05,Gimcheon Sangmu,Pohang South,4,1
+2026-12-05,V-Varen Nagasaki,Shimizu S-Pulse,2,2
+2026-12-05,Sabah,Melaka FC,3,0
+2026-12-05,Akron Togliatti,Orenburg,1,1
+2026-12-05,Konyaspor,Gaziantep,2,0
+2026-12-05,Alashkert,Urartu,0,1
+2026-12-05,KCB,Mara Sugar,4,0
+2026-12-05,Dinamo Tbilisi,Samgurali,2,1
+2026-12-05,Iberia 1999,Rustavi,0,3
+2026-12-05,Torpedo Kutaisi,Dinamo Batumi,0,2
+2026-12-05,Ellas Syrou,Asteras Tripolis B,1,0
+2026-12-05,Chonburi,Rasisalai Utd,4,2
+2026-12-05,Politehnica UTM,Milsami,0,3
+2026-12-05,Sheriff Tiraspol,Dacia Buiucani,4,0
+2026-12-05,Zimbru Chisinau,Petrocub,2,1
+2026-12-05,LNZ Cherkasy,Kolos Kovalivka,4,0
+2026-12-05,Karpaty Lviv,Obolon,1,0
+2026-12-05,Polissya Zhytomyr,Epitsentr,6,0
+2026-12-05,Tondela,Penafiel,1,1
+2026-12-05,Sisaket United,Lamphun Warrior,3,1
+2026-12-05,Kaiserslautern,Greuther Furth,3,2
+2026-12-05,Karlsruher SC,Holstein Kiel,0,1
+2026-12-05,Nurnberg,Bochum,1,3
+2026-12-05,Diyala,Al Karkh,1,1
+2026-12-05,Damascus Al Ahli,Al Wahda,0,1
+2026-12-05,Homs Al Fidaa,Al Nawaeir,1,1
+2026-12-05,Sutjeska,Arsenal Tivat,0,1
+2026-12-05,Bangkok Utd,Pattani,4,0
+2026-12-05,FK Skopje,Bregalnica Stip North,5,1
+2026-12-05,Al Fayha,Al Fateh Saudi,3,1
+2026-12-05,Chelsea,Liverpool,3,0
+2026-12-05,Llandudno,Cambrian United,2,4
+2026-12-05,Bolton,Blackburn,3,1
+2026-12-05,Bristol City,Swansea,2,4
+2026-12-05,Middlesbrough,Derby,1,1
+2026-12-05,Watford,Millwall,1,2
+2026-12-05,Real Sociedad B,Leganes,2,0
+2026-12-05,Dunkerque,Red Star,3,2
+2026-12-05,Maccabi Tel Aviv,Ironi Tiberias,2,0
+2026-12-05,Amedspor,Alanyaspor,1,1
+2026-12-05,Fortuna Koln,Hansa Rostock,1,2
+2026-12-05,Verl,Ingolstadt,2,1
+2026-12-05,Wurzburger Kickers,Viktoria Koln,1,4
+2026-12-05,Arsenal Tula,Ufa,2,2
+2026-12-05,Petrovac,Buducnost,1,1
+2026-12-05,Coastal Union,Fountain Gate,0,1
+2026-12-05,Mashujaa,JKT Tanzania,2,0
+2026-12-05,Selangor,DPMM,3,3
+2026-12-05,Panthrakikos,Karditsa,2,0
+2026-12-05,Monza,Como,2,0
+2026-12-05,Cesena,Carrarese,0,2
+2026-12-05,Mantova,Ascoli,2,2
+2026-12-05,Modena,Arezzo,3,0
+2026-12-05,Sigma Olomouc,Artis Brno Czech,3,0
+2026-12-05,Slovacko,Jablonec Czech,1,2
+2026-12-05,Hibernians,Hamrun,1,1
+2026-12-05,Ararat-Armenia,Pyunik Yerevan,0,0
+2026-12-05,Sochi,Leningradets,1,0
+2026-12-05,Al Kahraba,Naft Missan,1,1
+2026-12-05,Mouloudia Oujda,Yacoub El Mansour,1,1
+2026-12-05,Freiburg,Hoffenheim,1,1
+2026-12-05,RB Leipzig,Mainz,1,3
+2026-12-05,Union Berlin,Hamburger SV,1,2
+2026-12-05,Michalovce,Slovan Bratislava,1,1
+2026-12-05,Zenit,Baltika,1,1
+2026-12-05,Al Riyadh,Al Hazem Saudi,2,6
+2026-12-05,Aston Villa,Crystal Palace,3,3
+2026-12-05,Leeds,Ipswich,2,1
+2026-12-05,Carrick Rangers,Ballymena Northern,1,3
+2026-12-05,Cliftonville,Bangor FC Northern,1,0
+2026-12-05,Dungannon,Glentoran Northern,1,1
+2026-12-05,Portadown,Crusaders Northern,1,1
+2026-12-05,Chabab Atlas Khenifra,US Boujaad,0,0
+2026-12-05,Chabab Benguerir,USM Oujda,3,0
+2026-12-05,Aberdeen,Dundee Utd,1,2
+2026-12-05,Celtic,St Johnstone,5,1
+2026-12-05,Dundee FC,Falkirk,1,0
+2026-12-05,Motherwell,Kilmarnock,0,1
+2026-12-05,Aalesund,Bodo/Glimt,1,4
+2026-12-05,Walsall,Crawley,0,2
+2026-12-05,Tranmere,Salford,2,1
+2026-12-05,Peterborough,Oxford Utd,1,1
+2026-12-05,Cardiff,Lincoln,3,2
+2026-12-05,Charlton,Birmingham,2,1
+2026-12-05,Norwich,Wrexham,1,1
+2026-12-05,Portsmouth,West Brom,0,2
+2026-12-05,Crvena zvezda,Zeleznicar Pancevo,3,0
+2026-12-05,Sabadell,Eibar,0,0
+2026-12-05,Rayo Vallecano,Levante,2,1
+2026-12-05,Nacional,Benfica,0,4
+2026-12-05,Willem II,Feyenoord,1,0
+2026-12-05,Hapoel Petah Tikva,Kiryat Shmona,0,0
+2026-12-05,Ghaz Al Shamal,Karbala,1,0
+2026-12-05,CSKA Sofia,Septemvri Sofia,1,0
+2026-12-05,Hartberg,Grazer AK,1,2
+2026-12-05,Hap. Ramat Gan,Hapoel Jerusalem,0,0
+2026-12-05,Hottin,Al Karamah,0,2
+2026-12-05,Lille,Auxerre,1,1
+2026-12-05,Padova,L.R. Vicenza,1,1
+2026-12-05,Motor Lublin,Lech Poznan,2,2
+2026-12-05,Al Naft,Newroz,0,0
+2026-12-05,Sliema,Floriana,0,3
+2026-12-05,ASO Chlef,Olympique Akbou,0,1
+2026-12-05,Akhmat Grozny,Lokomotiv Moscow,2,2
+2026-12-05,Frosinone,Inter,4,4
+2026-12-05,Thun,Luzern,3,3
+2026-12-05,Vaduz,Young Boys,0,1
+2026-12-05,Sparta Prague,Mlada Boleslav Czech,2,2
+2026-12-05,Zilina,Trnava,1,1
+2026-12-05,Valerenga,Rosenborg,3,3
+2026-12-05,Airbus,Briton Ferry,1,1
+2026-12-05,Ammanford,Flint,0,1
+2026-12-05,Barry,Colwyn Bay,1,1
+2026-12-05,Nottingham,Brighton,0,0
+2026-12-05,Andorra,Oviedo,1,0
+2026-12-05,Villarreal,Real Sociedad,3,1
+2026-12-05,Eintracht Frankfurt,Werder Bremen,2,1
+2026-12-05,St. Mirren,Hearts,0,5
+2026-12-05,Hapoel Haifa,Maccabi Haifa,0,2
+2026-12-05,Santa Clara,FC Porto,2,2
+2026-12-05,CFR Cluj,FC Rapid Bucuresti,0,1
+2026-12-05,Linfield,Larne Northern,2,0
+2026-12-05,Juve Stabia,Benevento,2,1
+2026-12-05,SK Rapid,LASK,0,1
+2026-12-05,AZ Alkmaar,PSV,1,2
+2026-12-05,GKS Katowice,Legia,1,1
+2026-12-05,Zurich,Lugano,1,1
+2026-12-05,Lens,Le Havre,0,1
+2026-12-05,Monaco,Angers,2,1
+2026-12-05,Paris FC,Le Mans,0,0
+2026-12-05,Strasbourg,Lorient,0,2
+2026-12-05,Napoli,Lecce,0,1
+2026-12-05,Brentford,Manchester City,1,1
+2026-12-05,Sittard,Zwolle,0,0
+2026-12-05,Tenerife,Eldense,1,1
+2026-12-05,Barcelona,Celta Vigo,4,1
+2026-12-05,Braga,Arouca,3,2
+2026-12-05,Huachipato,Nublense,1,1
+2026-12-05,La Serena,A. Italiano,0,0
+2026-12-05,Palestino,Everton,0,3
+2026-12-04,Syunik,Sardarapat,1,1
+2026-12-04,Slavia Sofia,Botev Vratsa,0,1
+2026-12-04,Al Shorta,Duhok,0,1
+2026-12-04,Mladost DG,Bokelj,4,1
+2026-12-04,Rayong FC,Sukhothai,5,1
+2026-12-04,Al Taliya,Al Jaish,1,1
+2026-12-04,Horriya,Tishreen,3,1
+2026-12-04,Al Khaleej,Al Ittihad Saudi,2,2
+2026-12-04,Al Ramtha,Shabab Al Ordon,3,1
+2026-12-04,Kitara,BUL,0,1
+2026-12-04,Maroons,Kigezi HomeBoyz,0,0
+2026-12-04,Mbeya City,Pamba,3,2
+2026-12-04,Jezero,Otrant,1,1
+2026-12-04,Erbil,Al Zawraa,1,3
+2026-12-04,Biskra,Khenchela,0,0
+2026-12-04,Al Talaba,Al Gharraf,1,1
+2026-12-04,BKMA,FC Gandzasar,0,0
+2026-12-04,Zira,Sabah FC,0,1
+2026-12-04,Al Ahli SC,Al Faisaly Saudi,2,1
+2026-12-04,Al Karma,Al Golan,2,3
+2026-12-04,FK Pardubice,Slavia Prague Czech,0,1
+2026-12-04,Shakhtar Donetsk,Kryvbas,0,0
+2026-12-04,Al Faisaly Amman,Al Wehdat,2,1
+2026-12-04,Dynamo Makhachkala,Krylya Sovetov,1,2
+2026-12-04,ES Setif,El Biar,0,0
+2026-12-04,Rouisset,Constantine,0,2
+2026-12-04,Wieczysta Krakow,Korona Kielce,2,3
+2026-12-04,Galatasaray,Rizespor,3,2
+2026-12-04,Al Nassr,Al Qadsiah Saudi,1,0
+2026-12-04,Arminia Bielefeld,SG Dynamo Dresden,0,0
+2026-12-04,Molde,Viking,3,5
+2026-12-04,Duisburg,Mannheim,3,1
+2026-12-04,Farul Constanta,FCSB,0,2
+2026-12-04,Leixoes,Feirense,0,1
+2026-12-04,Altach,Salzburg,1,6
+2026-12-04,Telstar,Groningen,1,1
+2026-12-04,Annecy,Laval,3,3
+2026-12-04,Boulogne,Pau FC,4,3
+2026-12-04,Clermont,Metz,0,3
+2026-12-04,Dijon,Sochaux,0,0
+2026-12-04,Grenoble,Guingamp,1,2
+2026-12-04,Montpellier,Nantes,1,1
+2026-12-04,Pisa,Sampdoria,2,0
+2026-12-04,Bayern Munich,Paderborn,1,0
+2026-12-04,Limavady,Coleraine Northern,0,4
+2026-12-04,Toulouse,PSG,0,2
+2026-12-04,Bologna,AS Roma,1,0
+2026-12-04,Sheffield Utd,West Ham,1,1
+2026-12-04,Alaves,Espanyol,2,2
+2026-12-04,Sporting CP,Maritimo,3,2
+2026-12-04,FC Tokyo,Kawasaki Frontale,1,0
+2026-12-04,Dila Gori,Spaeri,2,2
+2026-12-04,Meshakhte Tkibuli,Gagra,2,1
+2026-12-04,Mbeya City,Pamba,3,2
+2026-12-03,Tottenham,Fulham,1,1
+2026-12-03,Al Salt,Al Arabi Irbid,1,2
+2026-12-03,Al Quwa Al Jawiya,Zakho,0,0
+2026-12-03,Al Shorta,Qamishli,2,0
+2026-12-03,Al Shabab,Al Ettifaq Saudi,1,0
+2026-12-03,Al Taawon,Abha Saudi,2,1
+2026-12-03,Al Mosul,Al Minaa,2,0
+2026-12-03,Entebbe UPPC,Express,0,1
+2026-12-03,Al Jazeera Amman,Al Hussein,1,3
+2026-12-03,Levski Sofia,Ludogorets,0,1
+2026-12-03,Rijeka,Din. Zagreb,1,2
+2026-12-03,Al Hilal,Al Diriyah Saudi,3,0
+2026-12-03,AF Elbasani,KF Tirana,0,1
+2026-12-03,Partizani,Egnatia,0,3
+2026-12-03,Hapoel Tel Aviv,Netanya,5,1
+2026-12-02,Liberec,Ostrava Czech,3,1
+2026-12-02,Teuta,Vllaznia,2,0
+2026-12-02,Real Sociedad,Real Madrid,0,4
+2026-12-02,Maccabi Haifa,Beitar Jerusalem,2,2
+2026-12-02,Chelsea,Crystal Palace,2,1
+2026-12-02,Liverpool,Sunderland,2,1
+2026-12-02,Manchester City,Leeds,2,0
+2026-12-02,Dundee FC,Celtic,1,3
+2026-12-02,Falkirk,Motherwell,1,1
+2026-12-02,Hearts,Aberdeen,4,1
+2026-12-02,Kilmarnock,Hibernian,1,2
+2026-12-02,Rangers,Dundee Utd,3,0
+2026-12-02,St Johnstone,St. Mirren,1,4
+2026-12-02,Leiria,Sporting CP B,1,1
+2026-12-02,Aston Villa,Everton,2,1
+2026-12-02,Bournemouth,Brighton,0,0
+2026-12-02,Brentford,Arsenal,1,1
+2026-12-02,Recoleta,San Luis,2,3
+2026-12-02,Migori,3K FC,1,1
+2026-12-02,Struga,Tikves North,1,0
+2026-12-02,Shkendija,Arsimi North,0,0
+2026-12-02,Vardar,Bashkimi North,2,1
+2026-12-02,Nairobi United,Tusker,2,0
+2026-12-02,Kataka,Mbarara City,2,0
+2026-12-02,NEC FC,Police,1,0
+2026-12-02,Doqarah,Al Buqaa,3,0
+2026-12-01,FK Skopje,Shkendija Haracine North,1,1
+2026-12-01,Ario Eslamshahr,Niroye Zamini,0,1
+2026-12-01,Bregalnica Stip,Sileks North,0,1
+2026-12-01,Homs Al Fidaa,Damascus Al Ahli,1,1
+2026-12-01,Lugazi,URA SC,1,1
+2026-12-01,BUL,Kigezi HomeBoyz,3,2
+2026-12-01,Kitara,Maroons,4,1
+2026-12-01,Olympique Akbou,Temouchent,2,0
+2026-12-01,Dila Gori,Samgurali,2,0
+2026-12-01,Iberia 1999,Dinamo Batumi,0,0
+2026-12-01,Saoura,Kabylie,1,0
+2026-12-01,UPDF,Vipers,0,1
+2026-12-01,Ironi Tiberias,Hap. Ramat Gan,1,0
+2026-12-01,Maccabi Petah Tikva,Hapoel Petah Tikva,1,1
+2026-12-01,Hapoel Jerusalem,Hapoel Haifa,1,2
+2026-12-01,Kiryat Shmona,Maccabi Tel Aviv,1,3
+2026-12-01,Leyton Orient,Peterborough,2,1
+2026-12-01,Oxford Utd,Sheffield Wed,2,1
+2026-12-01,Barnsley,Wycombe,2,2
+2026-12-01,Blackpool,Luton,0,2
+2026-12-01,Burton,Wigan,1,1
+2026-12-01,Cambridge Utd,Leicester,3,0
+2026-12-01,Huddersfield,Stevenage,1,0
+2026-12-01,Mansfield,Stockport County,0,2
+2026-12-01,Notts County,AFC Wimbledon,1,1
+2026-12-01,Plymouth,Bromley,2,2
+2026-12-01,York City,Shrewsbury,4,1
+2026-12-01,Oldham,Bristol Rovers,0,0
+2026-12-01,Grimsby,Colchester,2,1
+2026-12-01,Newport,Walsall,2,2
+2026-12-01,Northampton,Fleetwood,0,1
+2026-12-01,Accrington,Crewe,0,2
+2026-12-01,Barnet,Rotherham,3,0
+2026-12-01,Cheltenham,Rochdale,1,2
+2026-12-01,Chesterfield,Exeter,1,0
+2026-12-01,Crawley,Port Vale,0,3
+2026-12-01,Gillingham,Swindon,1,0
+2026-12-01,Reading,Doncaster,1,2
+2026-12-01,Coventry,Ipswich,2,0
+2026-11-30,Sardarapat,Ararat-Armenia,0,4
+2026-11-30,Besat Kermanshah,Shenavarsazi Qeshm,2,0
+2026-11-30,Havadar SC,Shahin Bandar Ameri,2,1
+2026-11-30,Mara Sugar,Kakamega Homeboyz,2,2
+2026-11-30,Mombasa United,APS Bomet,0,0
+2026-11-30,Bokelj,Jezero,1,1
+2026-11-30,Mathare Utd.,Gor Mahia,1,3
+2026-11-30,Biskra,Rouisset,0,0
+2026-11-30,El Biar,ASO Chlef,2,0
+2026-11-30,Khenchela,ES Setif,1,1
+2026-11-30,Athens Kallithea,Zakynthos,2,1
+2026-11-30,Al Nawaeir,Al Ittihad Aleppo,0,2
+2026-11-30,Naft Bandar Abbas,Mes Kerman,1,1
+2026-11-30,Novin Ahvaz,Saipa,0,0
+2026-11-30,Ural,Shinnik Yaroslavl,2,0
+2026-11-30,Tekstilshtik,Yenisey,2,1
+2026-11-30,FC Gandzasar,Alashkert,0,6
+2026-11-30,Rustavi,Spaeri,2,1
+2026-11-30,Torpedo Kutaisi,Gagra,4,4
+2026-11-30,Arsenal Tula,Sochi,0,0
+2026-11-30,Goztepe,Trabzonspor,0,1
+2026-11-30,Shakhtar Donetsk,Bukovyna,0,0
+2026-11-30,Lecce,Atalanta,1,2
+2026-11-30,Korona Kielce,Cracovia,0,1
+2026-11-30,Lillestrom,HamKam,2,0
+2026-11-30,Academica,Torreense,0,0
+2026-11-30,Catanzaro,Avellino,2,1
+2026-11-30,Cagliari,AC Milan,0,1
+2026-11-30,Espanyol,Getafe,0,0
+2026-11-30,Benfica,Famalicao,4,0
+2026-11-30,Casa Pia,Braga,1,1
+2026-11-30,Waterhouse,Molynes,0,0
+2026-11-29,Ulsan HD,Jeonbuk South,1,2
+2026-11-29,Yokohama F. Marinos,FC Tokyo,1,1
+2026-11-29,Cheonan City,Daegu South,1,1
+2026-11-29,Gyeongnam,Seoul E-Land South,0,2
+2026-11-29,Jeonnam,Suwon Bluewings South,2,2
+2026-11-29,Suwon FC,Cheongju South,3,3
+2026-11-29,Kawasaki Frontale,Gamba Osaka,1,2
+2026-11-29,Nagoya Grampus,Avispa Fukuoka,1,0
+2026-11-29,AC Taipei,Taipower,2,1
+2026-11-29,Machida,Verdy,4,1
+2026-11-29,Incheon,Gangwon South,1,4
+2026-11-29,Meshakhte Tkibuli,Dinamo Tbilisi,3,0
+2026-11-29,Neman,FC Gomel,2,3
+2026-11-29,Slavia Mozyr,Dynamo Brest,0,1
+2026-11-29,Corum,Kocaelispor,0,1
+2026-11-29,Ellas Syrou,AEL Larissa,3,0
+2026-11-29,Shabana,Ulinzi Stars,2,1
+2026-11-29,Epitsentr,LNZ Cherkasy,0,2
+2026-11-29,Kryvbas,Veres-Rivne,2,0
+2026-11-29,Leningradets,Ulyanovsk,2,3
+2026-11-29,Veles Moscow,Ufa,4,1
+2026-11-29,Penafiel,Benfica B,0,0
+2026-11-29,Sukhothai,Bangkok Utd,0,0
+2026-11-29,Taichung Rock,Kaohsiung,0,1
+2026-11-29,Den Haag,Utrecht,3,4
+2026-11-29,Udinese,Fiorentina,1,0
+2026-11-29,Ayutthaya Utd,Rayong FC,2,2
+2026-11-29,Young Lions,Lion City,1,2
+2026-11-29,Slavia Prague,Ostrava Czech,3,2
+2026-11-29,Everton,Liverpool,1,1
+2026-11-29,Arsenal Tivat,Petrovac,1,1
+2026-11-29,R. Volgograd,Kamaz,1,0
+2026-11-29,KCB,Bandari,1,0
+2026-11-29,Posta Rangers,Nairobi United,0,0
+2026-11-29,Port FC,Prachuap,1,1
+2026-11-29,Swansea,Cardiff,3,0
+2026-11-29,FK Rostov,Krasnodar,1,1
+2026-11-29,Viktoria Koln,Fortuna Koln,4,1
+2026-11-29,Leopards,Tusker,1,1
+2026-11-29,Braunschweig,Wolfsburg,1,1
+2026-11-29,Greuther Furth,Arminia Bielefeld,0,0
+2026-11-29,Magdeburg,Cottbus,2,1
+2026-11-29,Karditsa,Olympiacos Piraeus B,0,0
+2026-11-29,Valencia,Osasuna,1,1
+2026-11-29,Granada CF,Ceuta,3,1
+2026-11-29,Lyngby,Viborg,2,4
+2026-11-29,Randers FC,Horsens,1,0
+2026-11-29,Luzern,Lugano,2,2
+2026-11-29,Qarabag,Sumqayit,4,2
+2026-11-29,Petrocub,Politehnica UTM,2,0
+2026-11-29,Kalamaria,Panthrakikos,2,3
+2026-11-29,Panionios,Chrisoupolis,2,1
+2026-11-29,Feyenoord,Ajax,1,1
+2026-11-29,Sittard,Heerenveen,1,2
+2026-11-29,Fredrikstad,Aalesund,4,3
+2026-11-29,Ried,Hartberg,0,0
+2026-11-29,Sturm Graz,Tirol,1,2
+2026-11-29,Lech Poznan,Pogon Szczecin,0,3
+2026-11-29,Sassuolo,Napoli,0,0
+2026-11-29,Auxerre,Marseille,0,2
+2026-11-29,Modena,Padova,3,0
+2026-11-29,Sudtirol,Mantova,0,2
+2026-11-29,Jablonec,FK Pardubice Czech,1,0
+2026-11-29,Gorica,Din. Zagreb,0,3
+2026-11-29,Al Golan,Erbil,1,1
+2026-11-29,Al Karkh,Al Zawraa,0,1
+2026-11-29,Valletta,Hibernians,4,1
+2026-11-29,Brighton,Newcastle,0,1
+2026-11-29,Fulham,Bournemouth,1,2
+2026-11-29,Sunderland,Tottenham,0,2
+2026-11-29,Freiburg,RB Leipzig,2,2
+2026-11-29,Skalica,Michalovce,0,0
+2026-11-29,Novi Pazar,Crvena zvezda,0,3
+2026-11-29,Antwerp,Anderlecht,0,1
+2026-11-29,Pyunik Yerevan,Ararat,1,0
+2026-11-29,Hearts,Celtic,3,1
+2026-11-29,Mallorca,Castellon,0,0
+2026-11-29,Wehen,Meppen,1,1
+2026-11-29,Sion,Young Boys,0,1
+2026-11-29,Thun,St. Gallen,2,0
+2026-11-29,Zwolle,AZ Alkmaar,1,1
+2026-11-29,Brann,Kristiansund,2,0
+2026-11-29,Sandefjord,Tromso,2,2
+2026-11-29,Start,Sarpsborg 08,2,1
+2026-11-29,Karpaty Lviv,Polissya Zhytomyr,1,1
+2026-11-29,Zeleznicar Pancevo,OFK Beograd Mozzart Bet,2,0
+2026-11-29,Fenerbahce,Erzurumspor,3,0
+2026-11-29,Salzburg,LASK,1,1
+2026-11-29,Toulouse,Rennes,3,2
+2026-11-29,Sampdoria,Cremonese,1,2
+2026-11-29,Legia,Wieczysta Krakow,2,0
+2026-11-29,Hoffenheim,Augsburg,0,4
+2026-11-29,Duhok,Diyala,4,1
+2026-11-29,Naft Missan,Al Shorta,0,0
+2026-11-29,Arsenal,Manchester City,2,2
+2026-11-29,Marsaxlokk,Sliema,1,0
+2026-11-29,Lokomotiv Moscow,Dynamo Makhachkala,2,1
+2026-11-29,AS Roma,Monza,4,0
+2026-11-29,Hajduk Split,Rudes,4,1
+2026-11-29,Celta Vigo,Villarreal,1,2
+2026-11-29,Egnatia,AF Elbasani,2,1
+2026-11-29,Gil Vicente,Estoril,4,1
+2026-11-29,Yacoub El Mansour,Ittihad Khemisset,1,2
+2026-11-29,Viking,Valerenga,7,2
+2026-11-29,Ingolstadt,Regensburg,1,1
+2026-11-29,Arezzo,Pisa,1,0
+2026-11-29,Dortmund,Bayer Leverkusen,1,2
+2026-11-29,Coritiba,Flamengo RJ,2,2
+2026-11-29,Vitoria,Santos,2,3
+2026-11-29,Jagiellonia,Radomiak Radom,2,1
+2026-11-29,Como,Juventus,3,0
+2026-11-29,Real Sociedad,Sevilla,2,4
+2026-11-29,Cavalier,Tru-Juice,0,2
+2026-11-29,Dunbeholden,Racing United,2,2
+2026-11-29,Humble Lions,Montego Bay,1,5
+2026-11-29,FC Porto,Sporting CP,2,0
+2026-11-29,Corinthians,Gremio,3,1
+2026-11-29,Internacional,Bragantino,1,0
+2026-11-29,A. Italiano,Palestino,2,1
+2026-11-29,Everton,O'Higgins,2,2
+2026-11-29,Nublense,Cobresal,2,0
+2026-11-28,Seoul,Daejeon South,4,1
+2026-11-28,Shimizu S-Pulse,Urawa Reds,1,0
+2026-11-28,Kyoto,Cerezo Osaka,4,1
+2026-11-28,Gimhae,Seongnam South,0,2
+2026-11-28,Kashima Antlers,Okayama,1,1
+2026-11-28,Kashiwa Reysol,Sanfrecce Hiroshima,3,1
+2026-11-28,Bucheon FC 1995,Gimcheon Sangmu South,1,2
+2026-11-28,Pohang,Gwangju FC South,2,4
+2026-11-28,Negeri Sembilan,Terengganu,1,2
+2026-11-28,Sabah,Selangor,2,4
+2026-11-28,BATE,Isloch,1,1
+2026-11-28,FC Minsk,Dnepr Mogilev,0,2
+2026-11-28,Belshina,ML Vitebsk,0,2
+2026-11-28,Naftan,Din. Minsk,1,2
+2026-11-28,Rubin Kazan,Akron Togliatti,3,0
+2026-11-28,Milsami,Real Sireti,4,0
+2026-11-28,Pattani,Chiangrai Utd,1,5
+2026-11-28,Arsimi,Vardar North,0,1
+2026-11-28,Sileks,Struga North,1,0
+2026-11-28,Obolon,FK Zorya Luhansk,0,0
+2026-11-28,Balestier Khalsa,Hougang,0,0
+2026-11-28,Holstein Kiel,Kaiserslautern,3,0
+2026-11-28,SG Dynamo Dresden,St. Pauli,2,1
+2026-11-28,Rasisalai Utd,Buriram,1,5
+2026-11-28,Tikves,Shkendija North,0,2
+2026-11-28,Otrant,Mornar Bar,3,3
+2026-11-28,Al Hazem,Al Nassr Saudi,0,1
+2026-11-28,FC Voluntari,CFR Cluj,0,0
+2026-11-28,Barry,Caernarfon,2,2
+2026-11-28,Peterborough,Cambridge Utd,1,2
+2026-11-28,Blackburn,Charlton,1,0
+2026-11-28,Preston,Norwich,1,1
+2026-11-28,Bristol Rovers,Tranmere,1,3
+2026-11-28,Exeter,Crawley,0,0
+2026-11-28,Vora,Teuta,2,3
+2026-11-28,Turan Tovuz,Kapaz,2,1
+2026-11-28,Lamphun Warrior,Chonburi,3,0
+2026-11-28,Betis,Rayo Vallecano,0,1
+2026-11-28,Las Palmas,Andorra,4,1
+2026-11-28,Sakhnin,Maccabi Haifa,1,0
+2026-11-28,Radnik,Vojvodina,1,2
+2026-11-28,Al Naft,Al Quwa Al Jawiya,0,2
+2026-11-28,Samsunspor,Genclerbirligi,3,1
+2026-11-28,Mannheim,Stuttgart II,1,1
+2026-11-28,Preussen Munster,Verl,0,0
+2026-11-28,Saarbrucken,Alemannia Aachen,0,1
+2026-11-28,Kitara,Ntugasaze,2,1
+2026-11-28,Dacia Buiucani,Zimbru Chisinau,1,1
+2026-11-28,Asteras Tripolis B,Niki Volos,2,0
+2026-11-28,Panserraikos,Pyrgos,2,1
+2026-11-28,Al Talaba,Al Minaa,0,0
+2026-11-28,Frosinone,Parma,3,0
+2026-11-28,Ascoli,Entella,2,0
+2026-11-28,Carrarese,Juve Stabia,3,1
+2026-11-28,Empoli,Verona,2,2
+2026-11-28,Chaves,Tondela,1,1
+2026-11-28,Crusaders,Linfield Northern,0,3
+2026-11-28,Mlada Boleslav,Sigma Olomouc Czech,3,2
+2026-11-28,Teplice,Liberec Czech,2,2
+2026-11-28,Al Arabi Irbid,Al Faisaly Amman,2,0
+2026-11-28,Floriana,Hamrun,2,3
+2026-11-28,Urartu,Shirak Gyumri,2,4
+2026-11-28,Al Ettifaq,Al Hilal Saudi,1,3
+2026-11-28,Hamburger SV,Bayern Munich,0,0
+2026-11-28,Mainz,Union Berlin,2,1
+2026-11-28,Paderborn,Schalke,8,1
+2026-11-28,Komarno,Zilina,0,3
+2026-11-28,Westerlo,RAAL La Louviere,0,2
+2026-11-28,Corvinul,Farul Constanta,2,1
+2026-11-28,Bangor FC,Carrick Rangers Northern,1,2
+2026-11-28,Limavady,Portadown Northern,2,0
+2026-11-28,Aberdeen,Dundee FC,2,0
+2026-11-28,Dundee Utd,St Johnstone,2,7
+2026-11-28,Rangers,Falkirk,2,1
+2026-11-28,St. Mirren,Kilmarnock,1,4
+2026-11-28,Leeds,Coventry,3,0
+2026-11-28,Bodo/Glimt,KFUM Oslo,6,0
+2026-11-28,AFC Wimbledon,Barnsley,2,0
+2026-11-28,Bromley,Burton,0,3
+2026-11-28,Leicester,Mansfield,1,0
+2026-11-28,Luton,Oxford Utd,2,2
+2026-11-28,Sheffield Wed,Reading,1,4
+2026-11-28,Stevenage,Blackpool,0,0
+2026-11-28,Stockport County,Leyton Orient,1,2
+2026-11-28,Wigan,Plymouth,1,1
+2026-11-28,Wycombe,Bradford City,2,2
+2026-11-28,Birmingham,Bolton,2,4
+2026-11-28,Derby,Watford,0,0
+2026-11-28,Millwall,Burnley,0,1
+2026-11-28,West Brom,Bristol City,1,0
+2026-11-28,West Ham,Stoke,1,0
+2026-11-28,Wrexham,Portsmouth,1,0
+2026-11-28,Colchester,York City,2,1
+2026-11-28,Crewe,Grimsby,2,3
+2026-11-28,Fleetwood,Accrington,1,1
+2026-11-28,Port Vale,Newport,3,2
+2026-11-28,Rochdale,Barnet,2,1
+2026-11-28,Rotherham,Oldham,5,0
+2026-11-28,Salford,Gillingham,1,2
+2026-11-28,Shrewsbury,Cheltenham,1,3
+2026-11-28,Swindon,Chesterfield,0,2
+2026-11-28,Walsall,Northampton,3,0
+2026-11-28,KAC Kenitra,Chabab Atlas Khenifra,1,0
+2026-11-28,US Boujaad,Stade Marocain,0,0
+2026-11-28,Wydad Fes,Olympique Khouribga,1,2
+2026-11-28,Albacete,Tenerife,4,0
+2026-11-28,Eldense,Girona,3,2
+2026-11-28,Arouca,Rio Ave,0,0
+2026-11-28,Moreirense,Santa Clara,0,2
+2026-11-28,Excelsior,Telstar,1,0
+2026-11-28,Hap. Ramat Gan,Kiryat Shmona,1,0
+2026-11-28,SC Farense,Leiria,1,0
+2026-11-28,Austria Vienna,Wolfsberger AC,4,1
+2026-11-28,Hapoel Haifa,Ironi Tiberias,1,1
+2026-11-28,Noah,BKMA,4,0
+2026-11-28,Baltika,Akhmat Grozny,1,0
+2026-11-28,Gaziantep,Amedspor,1,2
+2026-11-28,Al Wahda,Al Taliya,1,1
+2026-11-28,Angers,Lens,2,5
+2026-11-28,L.R. Vicenza,Cesena,1,1
+2026-11-28,Newroz,Al Kahraba,1,1
+2026-11-28,Al Ramtha,Al Hussein,1,3
+2026-11-28,Torino,Lazio,1,2
+2026-11-28,Grasshoppers,Basel,2,1
+2026-11-28,Vaduz,Zurich,2,2
+2026-11-28,Maccabi Tel Aviv,Hapoel Petah Tikva,3,1
+2026-11-28,Hradec Kralove,Bohemians Czech,1,2
+2026-11-28,Osijek,Rijeka,1,0
+2026-11-28,Rosenborg,Molde,2,1
+2026-11-28,Cercle Brugge KSV,KV Mechelen,3,1
+2026-11-28,Eibar,Burgos CF,3,0
+2026-11-28,Al Ahli SC,Al Taawon Saudi,3,1
+2026-11-28,Ipswich,Aston Villa,2,2
+2026-11-28,Partizan,Radnicki Nis,1,0
+2026-11-28,Stuttgart,Eintracht Frankfurt,2,2
+2026-11-28,Motherwell,Hibernian,3,0
+2026-11-28,Academico Viseu,Alverca,1,2
+2026-11-28,Sporting CP B,Amarante,2,1
+2026-11-28,FCSB,Csikszereda M. Ciuc,2,0
+2026-11-28,Ballymena,Cliftonville Northern,2,1
+2026-11-28,Beitar Jerusalem,Hapoel Jerusalem,3,1
+2026-11-28,Palermo,Benevento,3,0
+2026-11-28,Servette,Lausanne,0,0
+2026-11-28,Le Havre,Strasbourg,1,3
+2026-11-28,Le Mans,Lille,2,1
+2026-11-28,Nice,Troyes,4,1
+2026-11-28,PSG,Lorient,2,0
+2026-11-28,Charleroi,Beveren,0,0
+2026-11-28,Lommel SK,Waregem,0,1
+2026-11-28,Inter,Genoa,4,0
+2026-11-28,Cambuur,Sparta Rotterdam,2,2
+2026-11-28,Real Madrid,Alaves,1,2
+2026-11-28,Valladolid,Real Sociedad B,3,1
+2026-11-28,Vitoria Guimaraes,Estrela,1,1
+2026-11-28,Coquimbo,Limache,3,1
+2026-11-28,Magallanes,San Marcos de Arica,1,1
+2026-11-28,Colo Colo,La Serena,2,2
+2026-11-27,Khujand,Barkchi Hisor,0,0
+2026-11-27,Shkendija Haracine,Bregalnica Stip North,0,0
+2026-11-27,Syunik,Van,2,0
+2026-11-27,Livyi Bereg,Kolos Kovalivka,1,0
+2026-11-27,Geylang,Tanjong Pagar,5,0
+2026-11-27,Uthai Thani,Sisaket United,2,2
+2026-11-27,Maccabi Petah Tikva,Hapoel Tel Aviv,2,0
+2026-11-27,Bashkimi,FK Skopje North,1,2
+2026-11-27,Al Jaish,Hottin,4,1
+2026-11-27,Al Karamah,Al Ittihad Aleppo,2,0
+2026-11-27,Al Nawaeir,Al Shorta,1,0
+2026-11-27,Qamishli,Damascus Al Ahli,2,1
+2026-11-27,Al Kholood,Al Khaleej Saudi,2,1
+2026-11-27,DPMM,Kelantan Red Warrior,5,0
+2026-11-27,Pamba,Namungo,2,2
+2026-11-27,Zakho,Karbala,3,0
+2026-11-27,Shabab Al Ordon,Al Salt,0,0
+2026-11-27,Al Qadsiah,Al Fayha Saudi,2,0
+2026-11-27,Ghaz Al Shamal,Al Karma,0,1
+2026-11-27,Kagera Sugar,Dodoma Jiji,0,0
+2026-11-27,Al Gharraf,Al Mosul,0,2
+2026-11-27,Dinamo Batumi,Dila Gori,2,0
+2026-11-27,Al Wehdat,Doqarah,2,0
+2026-11-27,Alanyaspor,Konyaspor,1,2
+2026-11-27,Artis Brno,Slovacko Czech,4,1
+2026-11-27,Istra 1961,Varazdin,2,1
+2026-11-27,Bochum,Darmstadt,2,0
+2026-11-27,Heidenheim,Nurnberg,3,1
+2026-11-27,Dinamo City,Partizani,1,4
+2026-11-27,Feirense,Portimonense,1,2
+2026-11-27,Hansa Rostock,TSV Havelse,2,0
+2026-11-27,Sonderjyske,Brondby,1,1
+2026-11-27,Grazer AK,Altach,2,3
+2026-11-27,NAC Breda,Den Bosch,6,2
+2026-11-27,Groningen,Willem II,1,1
+2026-11-27,Birkirkara,Mosta,1,1
+2026-11-27,Gornik Zabrze,Wisla Plock,3,2
+2026-11-27,Leganes,Sabadell,0,0
+2026-11-27,Briton Ferry,Penybont,1,2
+2026-11-27,Cambrian United,Trefelin,2,1
+2026-11-27,Colwyn Bay,Ammanford,3,0
+2026-11-27,Glentoran,Larne Northern,1,1
+2026-11-27,Coleraine,Dungannon Northern,0,1
+2026-11-27,Brest,Paris FC,1,0
+2026-11-27,Leuven,Kortrijk,2,2
+2026-11-27,Venezia,Bologna,0,0
+2026-11-27,Southampton,Middlesbrough,2,0
+2026-11-27,Nottingham,Chelsea,3,2
+2026-11-27,Levante,Racing Santander,1,3
+2026-11-27,Maritimo,Nacional,1,2
+2026-11-27,Fluminense,Cruzeiro,0,1
+2026-11-27,Antofagasta,Copiapo,2,0
+2026-11-26,Regar-TadAZ,Sardor Tursunzoda,2,0
+2026-11-26,Mara Sugar,Police FC,0,0
+2026-11-26,Tishreen,Homs Al Fidaa,0,1
+2026-11-26,Ural,Arsenal Tula,1,1
+2026-11-26,Al Fateh,Al Riyadh Saudi,1,0
+2026-11-26,Al Buqaa,Al Jazeera Amman,0,2
+2026-11-26,Abha,Al Shabab Saudi,0,1
+2026-11-26,Gor Mahia,Mombasa United,3,0
+2026-11-26,URA SC,Kigezi HomeBoyz,2,0
+2026-11-26,Al Faisaly,Al Diriyah Saudi,2,2
+2026-11-26,Doncaster,Huddersfield,2,3
+2026-11-26,Sao Paulo,Remo,3,1
+2026-11-26,Platense Municipal,FAS El,0,1
+2026-11-26,Tishreen,Homs Al Fidaa,0,1
+2026-11-25,Samgurali,Torpedo Kutaisi,0,1
+2026-11-25,Avispa Fukuoka,Yokohama F. Marinos,1,2
+2026-11-25,FC Tokyo,Sanfrecce Hiroshima,2,2
+2026-11-25,Okayama,Shimizu S-Pulse,2,0
+2026-11-25,V-Varen Nagasaki,Kawasaki Frontale,1,2
+2026-11-25,Kakamega Homeboyz,Shabana,3,2
+2026-11-25,Urawa Reds,Cerezo Osaka,2,2
+2026-11-25,Neftekhimik,R. Volgograd,2,1
+2026-11-25,3K FC,Nairobi United,0,2
+2026-11-25,APS Bomet,Migori,0,0
+2026-11-25,Tusker,Posta Rangers,2,1
+2026-11-25,Radnicki Nis,Zeleznicar Pancevo,0,2
+2026-11-25,Ulinzi Stars,Leopards,0,0
+2026-11-25,Bokelj,Petrovac,0,0
+2026-11-25,NEC FC,Kataka,2,1
+2026-11-25,Ntugasaze,Police,3,2
+2026-11-25,Kamaz,Yenisey,2,2
+2026-11-25,Rustavi,Meshakhte Tkibuli,2,1
+2026-11-25,Cremonese,Avellino,0,1
+2026-11-25,Mantova,Arezzo,3,0
+2026-11-25,Padova,Sampdoria,1,2
+2026-11-25,Pisa,Modena,1,1
+2026-11-25,Bolton,West Brom,1,3
+2026-11-25,Burnley,Birmingham,0,2
+2026-11-25,Watford,Blackburn,0,1
+2026-11-25,Stoke,Millwall,2,1
+2026-11-25,APS Bomet,Migori,0,0
+2026-11-25,Kakamega Homeboyz,Shabana,3,2
+2026-11-25,Tusker,Posta Rangers,2,1
+2026-11-25,Ulinzi Stars,Leopards,0,0
 2026-11-24,Bandari,Mathare Utd.,1,0
 2026-11-24,Blacks Power,Entebbe UPPC,1,0
 2026-11-24,UPDF,Mbarara City,1,0
@@ -1323,6 +2765,7 @@ date,home,away,hg,ag
 2026-10-30,Abha,Al Ittihad Saudi,1,1
 2026-10-30,Kataka,Police,1,2
 2026-10-30,Al Karma,Duhok,1,0
+2026-10-30,Al Ramtha,Al Buqaa,2,1
 2026-10-30,Turan Tovuz,Sabah FC,3,2
 2026-10-30,Karbala,Al Talaba,2,2
 2026-10-30,CSKA 1948 Sofia,Spartak Varna,6,1
@@ -1389,6 +2832,7 @@ date,home,away,hg,ag
 2026-10-29,Police FC,Ulinzi Stars,1,0
 2026-10-29,Al Naft,Al Kahraba,1,0
 2026-10-29,Al Khaleej,Al Hazem Saudi,4,2
+2026-10-29,Al Salt,Al Jazeera Amman,1,1
 2026-10-29,Al Quwa Al Jawiya,Al Minaa,0,0
 2026-10-29,Maardu,Elva,0,0
 2026-10-29,Inter Turku,HJK,2,4
