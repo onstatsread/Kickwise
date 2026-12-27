@@ -38,11 +38,94 @@ from daily_predictions import (
     draw_ratio_check,
     pred2_list_card,
     fav2_candidate, build_fav2_message,
-    build_pred2_text, pred2_color,
+    build_pred1_text, build_pred2_text, pred2_color,
 )
 
 # Low Ratio Under List: draw ratio must be below this (negatives included)
 LOW_RATIO_UNDER_MAX = 0.3
+
+# ============================================================
+# MARKET DRAW LISTS — TRACKING ONLY (Dec 2026 analysis, 4,790 scored
+# matches; rules found on Sep 11-Nov 16, checked on Nov 17-Dec 21).
+# All four use the BOOKMAKER'S draw odds (market_odds). Matches with no
+# market odds are skipped. Rules were mined from many combinations, so
+# expect weaker results going forward. Re-test after 3-4 weeks.
+#   1. Underdog double chance : market fav > 1.67 and market draw <= 3.25
+#        72% won overall (76% newer), price ~1.45, ROI ~ +4%
+#   2. Draw                    : market fav > 2.30 and market draw <= 3.10
+#        43% old / 50% new vs ~26% normally (only ~180 matches)
+#   3. Under 2.5               : model draw odds <= 8.62 and market draw <= 3.25
+#        56% old / 66% new vs ~48% normally
+#   4. Over 2.5                : value signal blank and market draw > 4.30
+#        66% old / 71% new vs ~52% normally
+# NOT A GUARANTEE. No goals-market odds were available, so lists 3-4 are
+# not checked against prices. The "underdog" in list 1 is the side with
+# the higher MODEL odds.
+# ============================================================
+MDL_DOG_FAV_MIN, MDL_DOG_DRAW_MAX = 1.67, 3.25
+MDL_DRAW_FAV_MIN, MDL_DRAW_DRAW_MAX = 2.30, 3.10
+MDL_UNDER_MODEL_DRAW_MAX, MDL_UNDER_MKT_DRAW_MAX = 8.62, 3.25
+MDL_OVER_MKT_DRAW_MIN = 4.30
+
+
+def _num(v):
+    return v if isinstance(v, (int, float)) and v == v and v > 0 else None
+
+
+def market_draw_lists(pred, league_name, home, away, match_time):
+    """Returns {"dogdc": card, "draw": card, "under": card, "over": card} for the lists this match qualifies for."""
+    mk = pred.get("market_odds") or {}
+    mh, md, ma = _num(mk.get("home_odds")), _num(mk.get("draw_odds")), _num(mk.get("away_odds"))
+    if not (mh and md and ma):
+        return {}
+    mo = pred.get("odds") or pred.get("oddsr") or {}
+    oh, od, oa = _num(mo.get("home_odds")), _num(mo.get("draw_odds")), _num(mo.get("away_odds"))
+    mkt_fav = min(mh, ma)
+    head = f"🕐 {match_time} | {league_name}\n👥 {home} vs {away}\n"
+    mkt_line = f"💰 Market: Home {mh} | Draw {md} | Away {ma}"
+    out = {}
+
+    if oh and oa and mkt_fav > MDL_DOG_FAV_MIN and md <= MDL_DOG_DRAW_MAX:
+        if oh <= oa:   # model favourite is home -> underdog is away
+            team, dog_odds = away, ma
+        else:
+            team, dog_odds = home, mh
+        dc_price = 1 / (1 / dog_odds + 1 / md)
+        out["dogdc"] = head + f"🛡️ {team} win or draw (est. odds {dc_price:.2f})\n" + mkt_line
+
+    if mkt_fav > MDL_DRAW_FAV_MIN and md <= MDL_DRAW_DRAW_MAX:
+        out["draw"] = head + f"🤝 Draw @ {md}\n" + mkt_line
+
+    if od and od <= MDL_UNDER_MODEL_DRAW_MAX and md <= MDL_UNDER_MKT_DRAW_MAX:
+        b46 = pred.get("b46") or pred.get("b46r") or "—"
+        out["under"] = head + f"⬇️ Under 2.5\n📋 B46: {b46}\n" + mkt_line
+
+    if not (pred.get("value_signal") or {}).get("under") and md > MDL_OVER_MKT_DRAW_MIN:
+        b46 = pred.get("b46") or pred.get("b46r") or "—"
+        out["over"] = head + f"⬆️ Over 2.5\n📋 B46: {b46}\n" + mkt_line
+
+    return out
+
+
+def wl1_extra_lines(pred):
+    """Watch List 1 extras: O/U 2.5 Model as percentages, and Prediction 1 / 2 as yes-no only."""
+    ou = pred.get("ou25") or {}
+    over_p, under_p = ou.get("over_pct"), ou.get("under_pct")
+    if not isinstance(over_p, (int, float)) or not isinstance(under_p, (int, float)):
+        # data source gave no percentages -> work them out from the model odds
+        oo, uo = ou.get("over_odds"), ou.get("under_odds")
+        if isinstance(oo, (int, float)) and isinstance(uo, (int, float)) and oo > 0 and uo > 0:
+            total = 1 / oo + 1 / uo
+            over_p, under_p = 100 / oo / total, 100 / uo / total
+        else:
+            over_p = under_p = None
+    if over_p is None:
+        ou_line = "⚽ O/U 2.5 Model: —"
+    else:
+        ou_line = f"⚽ O/U 2.5 Model: Over {over_p:.0f}% | Under {under_p:.0f}%"
+    p1 = "Yes" if build_pred1_text(pred) else "No"
+    p2 = "Yes" if build_pred2_text(pred) else "No"
+    return f"{ou_line}\n🎯 Prediction 1: {p1} | Prediction 2: {p2}"
 
 
 def get_fixtures_v2(date_str):
@@ -167,6 +250,7 @@ def main():
     pred2_cards = []        # Prediction 2 List matches
     fav2_items = []        # Favourite +2 Handicap List picks
     low_ratio_under_cards = []  # Low Ratio Under List matches
+    mdl_cards = {"dogdc": [], "draw": [], "under": [], "over": []}  # Market Draw Lists
 
     for m in all_matches:
         pred = get_prediction_v2(m["league_name"], m["fix"]["home"], m["fix"]["away"], date_str)
@@ -294,7 +378,8 @@ def main():
                         f"🕐 {match_time} | {m['league_name']}\n"
                         f"👥 {m['fix']['home']} vs {m['fix']['away']}\n"
                         f"🎯 Picks: {' | '.join(wl1_signals)}\n"
-                        f"📋 B46: {b46_clean}"
+                        f"📋 B46: {b46_clean}\n"
+                        f"{wl1_extra_lines(pred)}"
                     )
                     wl1_clean_cards.append(wl1_notify_clean)
                 if wl1_flags:
@@ -309,7 +394,8 @@ def main():
                         f"📋 B46: {b46_wl}\n"
                         f"🚩 Flags: {', '.join(wl1_flags)}\n"
                         f"💰 Draw: odds {model_odds.get('draw_odds')} | "
-                        f"value {value_pct.get('draw')}%"
+                        f"value {value_pct.get('draw')}%\n"
+                        f"{wl1_extra_lines(pred)}"
                     )
 
             # Watch List 2 — red flags on every DC1/DC2/DC3 pick
@@ -402,6 +488,16 @@ def main():
                     f"📐 Ratio: {_ratio:.2f}\n"
                     f"📈 O/U Result: {_ou}"
                 )
+
+
+            # Market Draw Lists — tracking only (see MARKET DRAW LISTS block)
+            try:
+                for _k, _card in market_draw_lists(
+                    pred, m["league_name"], m["fix"]["home"], m["fix"]["away"], match_time,
+                ).items():
+                    mdl_cards[_k].append(_card)
+            except Exception as e:
+                print(f"    ⚠️ market draw lists failed for {m['fix']['home']} vs {m['fix']['away']}: {type(e).__name__}: {e}")
 
 
             # Prediction 2 List — needs BOTH Prediction 2 and an H/D/A decision
@@ -586,6 +682,27 @@ def main():
         send_telegram_notification(low_ratio_under_message, "dratio")
     else:
         print("\nℹ️ Low ratio under list: no matches today.")
+
+    if any(mdl_cards.values()):
+        _titles = {
+            "dogdc": "🛡️ UNDERDOG WIN OR DRAW (~72% won, odds ~1.45)",
+            "draw": "🤝 DRAW (~45%, odds ~3.0, small sample)",
+            "under": "⬇️ UNDER 2.5 (~60%)",
+            "over": "⬆️ OVER 2.5 (~68%)",
+        }
+        _parts = [
+            f"📊 Kickwise Market Draw Lists — {today_display}\n"
+            "TRACKING ONLY — rules from Sep-Dec 2026 data. Not a guarantee; "
+            "check real prices first."
+        ]
+        for _k in ("dogdc", "draw", "under", "over"):
+            if mdl_cards[_k]:
+                _parts.append(f"{_titles[_k]} — {len(mdl_cards[_k])} match(es)\n\n" + "\n\n".join(mdl_cards[_k]))
+            else:
+                _parts.append(f"{_titles[_k]} — none today")
+        send_telegram_notification("\n\n".join(_parts), "dratio")
+    else:
+        print("\nℹ️ Market draw lists: no matches today.")
 
     if pred2_cards:
         pred2_message = (
