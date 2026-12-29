@@ -108,7 +108,7 @@ def market_draw_lists(pred, league_name, home, away, match_time):
 
 
 def wl1_extra_lines(pred):
-    """Watch List 1 extras: O/U 2.5 Model as percentages, and Prediction 1 / 2 as yes-no only."""
+    """Watch List 1 extras: O/U 2.5 Model as percentages, Prediction 1 yes/no, and Prediction 2 yes/no plus its colour when it exists."""
     ou = pred.get("ou25") or {}
     over_p, under_p = ou.get("over_pct"), ou.get("under_pct")
     if not isinstance(over_p, (int, float)) or not isinstance(under_p, (int, float)):
@@ -124,7 +124,11 @@ def wl1_extra_lines(pred):
     else:
         ou_line = f"⚽ O/U 2.5 Model: Over {over_p:.0f}% | Under {under_p:.0f}%"
     p1 = "Yes" if build_pred1_text(pred) else "No"
-    p2 = "Yes" if build_pred2_text(pred) else "No"
+    if build_pred2_text(pred):
+        _name, _dot = pred2_color(pred)
+        p2 = f"Yes {_dot} {_name}"
+    else:
+        p2 = "No"
     return f"{ou_line}\n🎯 Prediction 1: {p1} | Prediction 2: {p2}"
 
 
