@@ -39,6 +39,7 @@ from daily_predictions import (
     pred2_list_card,
     fav2_candidate, build_fav2_message,
     build_pred1_text, build_pred2_text, pred2_color,
+    _load_extra_bots, _post_to_bot,
 )
 
 # Low Ratio Under List: draw ratio must be below this (negatives included)
@@ -107,8 +108,8 @@ def market_draw_lists(pred, league_name, home, away, match_time):
     return out
 
 
-def wl1_extra_lines(pred):
-    """Watch List 1 extras: O/U 2.5 Model as percentages, Prediction 1 yes/no, and Prediction 2 yes/no plus its colour when it exists."""
+def ou25_model_pcts(pred):
+    """(over %, under %) from the model O/U 2.5, or None if unavailable."""
     ou = pred.get("ou25") or {}
     over_p, under_p = ou.get("over_pct"), ou.get("under_pct")
     if not isinstance(over_p, (int, float)) or not isinstance(under_p, (int, float)):
@@ -116,13 +117,18 @@ def wl1_extra_lines(pred):
         oo, uo = ou.get("over_odds"), ou.get("under_odds")
         if isinstance(oo, (int, float)) and isinstance(uo, (int, float)) and oo > 0 and uo > 0:
             total = 1 / oo + 1 / uo
-            over_p, under_p = 100 / oo / total, 100 / uo / total
-        else:
-            over_p = under_p = None
-    if over_p is None:
+            return 100 / oo / total, 100 / uo / total
+        return None
+    return over_p, under_p
+
+
+def wl1_extra_lines(pred):
+    """Watch List 1 extras: O/U 2.5 Model as percentages, Prediction 1 yes/no, and Prediction 2 yes/no plus its colour when it exists."""
+    pcts = ou25_model_pcts(pred)
+    if pcts is None:
         ou_line = "⚽ O/U 2.5 Model: —"
     else:
-        ou_line = f"⚽ O/U 2.5 Model: Over {over_p:.0f}% | Under {under_p:.0f}%"
+        ou_line = f"⚽ O/U 2.5 Model: Over {pcts[0]:.0f}% | Under {pcts[1]:.0f}%"
     p1 = "Yes" if build_pred1_text(pred) else "No"
     if build_pred2_text(pred):
         _name, _dot = pred2_color(pred)
@@ -130,6 +136,38 @@ def wl1_extra_lines(pred):
     else:
         p2 = "No"
     return f"{ou_line}\n🎯 Prediction 1: {p1} | Prediction 2: {p2}"
+
+
+# ============================================================
+# WATCH LIST 1 — "BADASS" FILTER. A Watch List 1 match is also sent to the
+# extra Telegram bot whose name contains BADASS_BOT_NAME when ALL are true:
+#   1. model O/U 2.5 under % is bigger than over %
+#   2. Prediction 2 colour is not black (no Prediction 2 = no colour = fine)
+#   3. Prediction 1 OR Prediction 2 exists (either one is "Yes")
+# ============================================================
+BADASS_BOT_NAME = "badass"
+
+
+def wl1_badass_ok(pred):
+    pcts = ou25_model_pcts(pred)
+    if pcts is None or not pcts[1] > pcts[0]:
+        return False
+    has_p1 = bool(build_pred1_text(pred))
+    has_p2 = bool(build_pred2_text(pred))
+    if has_p2 and pred2_color(pred)[0] == "black":
+        return False
+    return has_p1 or has_p2
+
+
+def send_to_named_bot(name_part, message):
+    """Send a message to the extra bot(s) whose name contains name_part (any list setting)."""
+    sent = False
+    for bot in _load_extra_bots():
+        if name_part.lower() in bot["name"].lower():
+            _post_to_bot(bot["name"], bot["token"], bot["chat_id"], message)
+            sent = True
+    if not sent:
+        print(f"⚠️ No extra bot with '{name_part}' in its name was found in TELEGRAM_BOTS — badass list not sent.")
 
 
 def get_fixtures_v2(date_str):
@@ -244,6 +282,7 @@ def main():
     dc3_notify_cards = []
     wl1_notify_cards = []   # watch list 1: flagged 2-handicap picks
     wl1_clean_cards = []    # watch list 1: 2-handicap picks with no flags
+    wl1_badass_cards = []   # watch list 1 matches passing the badass filter
     wl2_danger_cards = []   # watch list 2: 2-3 flags
     wl2_caution_cards = []  # watch list 2: 1 flag
     wl2_clean_cards = []    # watch list 2: 0 flags
@@ -373,6 +412,7 @@ def main():
                 )
 
             # Watch List 1 — red flags on the bot's own 2-handicap picks
+            wl1_flags = []  # reset for every match
             if wl1_signals or not WATCHLIST1_ONLY_2HC_PICKS:
                 wl1_flags = check_watch_list_1(pred, m["league_name"])
                 if not wl1_flags and wl1_signals:
@@ -401,6 +441,22 @@ def main():
                         f"value {value_pct.get('draw')}%\n"
                         f"{wl1_extra_lines(pred)}"
                     )
+
+            # Watch List 1 — Badass filter (see WATCH LIST 1 BADASS FILTER block)
+            try:
+                if (wl1_flags or wl1_signals) and wl1_badass_ok(pred):
+                    _ba_b46 = pred.get("b46") or pred.get("b46r") or "—"
+                    _ba_status = f"🚩 Flags: {', '.join(wl1_flags)}" if wl1_flags else "✅ No flags"
+                    wl1_badass_cards.append(
+                        f"🕐 {match_time} | {m['league_name']}\n"
+                        f"👥 {m['fix']['home']} vs {m['fix']['away']}\n"
+                        f"🎯 Picks: {' | '.join(wl1_signals) if wl1_signals else '—'}\n"
+                        f"📋 B46: {_ba_b46}\n"
+                        f"{_ba_status}\n"
+                        f"{wl1_extra_lines(pred)}"
+                    )
+            except Exception as e:
+                print(f"    ⚠️ badass filter failed for {m['fix']['home']} vs {m['fix']['away']}: {type(e).__name__}: {e}")
 
             # Watch List 2 — red flags on every DC1/DC2/DC3 pick
             if wl2_signals:
@@ -613,6 +669,17 @@ def main():
         send_telegram_notification("\n\n".join(wl1_parts), "wl1")
     else:
         print("\nℹ️ Watch list 1: no 2-handicap picks today.")
+
+    if wl1_badass_cards:
+        send_to_named_bot(
+            BADASS_BOT_NAME,
+            f"🔥 Kickwise Watch List 1 — Badass Filter — {today_display}\n"
+            f"{len(wl1_badass_cards)} match(es): under % bigger than over % + "
+            "Prediction 2 not black + Prediction 1 or 2 present\n\n"
+            + "\n\n".join(wl1_badass_cards),
+        )
+    else:
+        print("\nℹ️ Watch list 1 badass filter: no matches today.")
 
     if wl2_danger_cards or wl2_caution_cards or wl2_clean_cards:
         wl2_parts = [f"⚠️ Kickwise Watch List 2 — {today_display}"]
