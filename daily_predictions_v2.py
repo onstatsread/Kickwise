@@ -123,7 +123,7 @@ def ou25_model_pcts(pred):
 
 
 def wl1_extra_lines(pred):
-    """Watch List 1 extras: O/U 2.5 Model as percentages, Prediction 1 yes/no, and Prediction 2 yes/no plus its colour when it exists."""
+    """Watch List 1 extras: O/U 2.5 Model as percentages, Prediction 1 yes/no, and Prediction 2 yes/no plus its colour when it exists, and whether the value Signal is present (yes/no)."""
     pcts = ou25_model_pcts(pred)
     if pcts is None:
         ou_line = "⚽ O/U 2.5 Model: —"
@@ -135,7 +135,8 @@ def wl1_extra_lines(pred):
         p2 = f"Yes {_dot} {_name}"
     else:
         p2 = "No"
-    return f"{ou_line}\n🎯 Prediction 1: {p1} | Prediction 2: {p2}"
+    sig = "Yes" if (pred.get("value_signal") or {}).get("under") else "No"
+    return f"{ou_line}\n🎯 Prediction 1: {p1} | Prediction 2: {p2}\n📡 Signal: {sig}"
 
 
 # ============================================================
